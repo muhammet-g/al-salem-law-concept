@@ -1,8 +1,12 @@
+// وحّد الأرقام العربية والفارسية للتحقق من الصيغة دون تغيير قيمة الحقل.
+// Normalize Arabic and Persian digits for format checks without changing the field value.
 const normalizeDigits = (value) => value.replace(/[٠-٩۰-۹]/g, (digit) => {
   const code = digit.codePointAt(0);
   return String(code - (code >= 0x6f0 ? 0x6f0 : 0x660));
 });
 
+// أعد معرف الرسالة المترجمة أو null؛ التحقق من الصيغة لا يثبت الهوية أو ملكية البريد.
+// Return a localized message key or null; format validation does not verify identity or email ownership.
 export function validateField(key, control, serviceKeys) {
   const value = control.value.trim();
   if (key === 'name') {

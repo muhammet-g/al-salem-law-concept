@@ -1,10 +1,14 @@
 import { services, escapeHTML } from './shared.js';
 
+// النموذج عرض محلي فقط؛ غياب action وname وزر submit مقصود لمنع إرسال البيانات.
+// This is a local demo; omitting action, field names and a submit button deliberately prevents data submission.
 export function renderConsultation(copy, lang) {
   const t = (key) => escapeHTML(copy[key]);
   const field = (id, type) => `<div class="field ${id === 'summary' ? 'field--full' : ''}"><label for="demo-${id}">${t(`form.${id}.label`)}</label>
     ${id === 'summary' ? '<textarea id="demo-summary" rows="4" maxlength="600" aria-describedby="summary-help"></textarea>' : id === 'service' ? `<select id="demo-service" required aria-describedby="service-help"><option value="">${t('form.service.prompt')}</option>${services.map((key) => `<option value="${key}">${t(key === 'advice' ? 'form.service.other' : `service.${key}.title`)}</option>`).join('')}</select>` : `<input id="demo-${id}" type="${type}" ${id === 'name' || id === 'phone' ? 'required' : ''} ${id === 'email' || id === 'phone' ? 'dir="ltr"' : ''} ${id === 'name' ? 'maxlength="100"' : id === 'email' ? 'maxlength="254"' : ''} autocomplete="off" aria-describedby="${id}-help" />`}
     <small class="field-help" id="${id}-help">${t(`form.${id}.help`)}</small><span class="field-error" id="${id}-error" hidden></span></div>`;
+  // أرسل نصوص التحقق المطلوبة فقط، دون تحميل ملف المحتوى كاملًا.
+  // Include only the copy needed for validation, rather than the entire content file.
   const clientCopy = {
     errors: Object.fromEntries(Object.entries(copy).filter(([key]) => key.startsWith('error.'))),
     selected: copy['form.service-selected'],
@@ -26,6 +30,7 @@ export function renderConsultation(copy, lang) {
       <form id="consultation-form" novalidate aria-labelledby="consultation-form-title" aria-describedby="form-sensitive-note" autocomplete="off">
         <div id="form-errors" class="form-message form-message--error" role="region" aria-labelledby="form-errors-title" tabindex="-1" hidden><p id="form-errors-title">${t('form.error-summary')}</p><ul data-error-list></ul></div>
         <p class="service-selection" id="service-selection" aria-live="polite" aria-atomic="true"></p>
+        <!-- تبقى الحقول معطلة حتى تتهيأ المعالجة المحلية. | Keep fields disabled until local handling is initialized. -->
         <fieldset disabled data-form-fields><legend class="visually-hidden">${t('a11y.form')}</legend><p class="required-note">${t('form.required-note')}</p>
           <div class="form-grid">${field('name', 'text')}${field('phone', 'tel')}${field('email', 'email')}${field('service')}${field('summary')}
             <div class="field field--full consent-field"><label class="checkbox-label" for="demo-consent"><input id="demo-consent" type="checkbox" required /><span>${t('form.consent.label')}</span></label><span class="field-error" id="consent-error" hidden></span><a class="privacy-link" href="${lang === 'ar' ? '/privacy.html' : '/en/privacy.html'}" target="_blank" rel="noopener noreferrer">${t('form.privacy.link')}</a></div>
@@ -40,5 +45,6 @@ export function renderConsultation(copy, lang) {
   </div>
   <script type="application/json" id="consultation-copy">${JSON.stringify(clientCopy).replaceAll('<', '\\u003c')}</script>
   </section>
+  <!-- تأكيد المغادرة يحمي المستخدم من فقد المدخلات عند تغيير اللغة. | Confirm navigation to avoid silently losing entries when changing language. -->
   <dialog class="language-dialog" id="language-confirmation" aria-labelledby="language-confirmation-title"><h2 id="language-confirmation-title">${t('language.leave')}</h2><form method="dialog"><button class="button button--primary" value="cancel" autofocus>${t('language.cancel')}</button><button class="button button--secondary" type="button" data-confirm-language>${t('language.continue')}</button></form></dialog>`;
 }

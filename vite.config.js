@@ -2,6 +2,8 @@ import { defineConfig } from 'vite';
 import { fileURLToPath } from 'node:url';
 import { pages } from './build/pages.js';
 
+// أربع صفحات HTML مستقلة؛ لا تضف تحويل SPA يحجب صفحات الخصوصية واللغات.
+// Four independent HTML pages; avoid an SPA rewrite that masks privacy and language routes.
 export default defineConfig({
   plugins: [pages()],
   build: {

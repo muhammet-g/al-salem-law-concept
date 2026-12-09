@@ -1,4 +1,5 @@
-﻿.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+// أدوات مشتركة وعناوين الأقسام | Shared utilities and section headings
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 .section-space { padding-block: clamp(2.5rem, 4.3vw, 4rem); }
 .section-kicker { display: flex; align-items: center; gap: .65rem; margin: 0 0 .65rem; color: var(--color-ink); font-size: 1rem; font-weight: 600; }
 .section-kicker::before { content: ''; width: 1.5rem; height: 2px; background: var(--color-accent); transform: scaleX(1); }
@@ -12,6 +13,7 @@ html[lang='en'] .section-title { line-height: 1.2; letter-spacing: -.035em; }
 .text-link { display: inline-flex; align-items: center; gap: .75rem; min-height: 2.75rem; padding-block: .4rem; color: var(--color-ink); font-size: .875rem; font-weight: 600; text-decoration: none; }
 .text-link:hover { text-decoration: underline; }
 button.text-link { background: none; border: 0; }
+// شريط الخبرة والعدادات | Experience strip and counters
 .trust { padding-block: .5rem 1.5rem; }
 .trust > .container { display: grid; grid-template-columns: 1fr 3fr; align-items: center; gap: 1.5rem; padding: 1.5rem 2rem; background: var(--color-sage); border-radius: var(--radius-card); }
 .trust-heading h2 { font-size: 1.125rem; font-weight: 600; margin: 0; max-width: 12ch; color: var(--color-ink); }
@@ -22,6 +24,7 @@ button.text-link { background: none; border: 0; }
 .trust-number { position: relative; inline-size: 2.1ch; block-size: 1.2em; flex: 0 0 2.1ch; }
 .trust-number [data-count-value] { position: absolute; inset: 0; display: flex; align-items: center; }
 .trust-list p > span:last-child { color: var(--color-muted); font-size: .8125rem; max-width: 14ch; }
+// الخدمات القانونية | Legal services
 .featured-services, .other-services { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
 .other-services { margin-block-start: 1rem; }
 .service-item { position: relative; display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: 1.75rem; background: var(--color-white); border: 1px solid var(--color-divider); border-radius: var(--radius-card); isolation: isolate; transition: transform 280ms ease, background-color 280ms ease; }
@@ -37,6 +40,7 @@ button.text-link { background: none; border: 0; }
 .service-item p { margin: 0 0 1rem; font-size: 1rem; color: var(--color-muted); line-height: 1.85; }
 .service-link { margin-block-start: auto; font-size: .9375rem; }
 .service-link .link-arrow { width: 1rem; }
+// نبذة المكتب والمنهج المهني | Firm profile and professional approach
 .about { background: var(--color-sage); margin-block: 1rem; }
 .about-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 2rem; }
 .professional-profile { padding: 2rem; border: 1px solid #d2d8c9; border-radius: var(--radius-card); background: var(--color-white); }
@@ -53,11 +57,13 @@ button.text-link { background: none; border: 0; }
 .professional-values li > span { display: block; font-family: var(--font-numerals); font-size: .75rem; margin-block-end: .5rem; color: var(--color-muted); }
 .professional-values strong { font-size: 1rem; color: var(--color-ink); font-weight: 600; }
 .professional-values p { font-size: 1rem; color: var(--color-muted); margin: .35rem 0 0; }
+// مراحل العمل | Working process
 .process-steps { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; padding: 0; margin: 0; list-style: none; }
 .process-steps li { position: relative; padding: 1.5rem; border: 1px solid var(--color-divider); border-radius: var(--radius-card); background: var(--color-white); }
 .process-number { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; font-family: var(--font-numerals); font-size: .9375rem; color: var(--color-ink); background: var(--color-sand); border-radius: 50%; }
 .process-steps h3 { font-size: 1.25rem; margin: 1rem 0 .5rem; color: var(--color-ink); }
 .process-steps p { font-size: 1rem; color: var(--color-muted); margin: 0; }
+// الأسئلة الشائعة | FAQs
 .faq { background: #eeeee6; }
 .faq-grid { display: grid; grid-template-columns: .65fr 1.35fr; gap: 3rem; }
 .faq-item { border: 1px solid var(--color-divider); border-radius: 1.1rem; padding-inline: 1.25rem; margin-block-end: .65rem; background: var(--color-white); position: relative; isolation: isolate; }
@@ -72,6 +78,7 @@ button.text-link { background: none; border: 0; }
 .faq-item[open] .faq-symbol::after { transform: rotate(0); }
 .faq-answer { padding-block-end: 1rem; }
 .faq-answer p { font-size: 1.0625rem; color: var(--color-muted); margin: 0; }
+// التذييل | Footer
 .site-footer { border-block-start: 1px solid var(--color-divider); padding-block: 1.5rem; }
 .footer-top { display: flex; align-items: center; gap: 2rem; }
 .footer-wordmark { text-decoration: none; font-size: 1.75rem; font-weight: 600; color: var(--color-ink); flex-shrink: 0; }
@@ -87,6 +94,7 @@ button.text-link { background: none; border: 0; }
 .footer-bottom a:active { transform: translateY(0); }
 .footer-bottom { padding-block-start: 1rem; }
 .footer-bottom a[lang='ar'] { font-family: 'IBM Plex Arabic UI', sans-serif; }
+// صفحة الخصوصية | Privacy page
 .privacy-page { max-width: 55rem; padding-block: 2.5rem; }
 .privacy-heading { margin-block-end: 2rem; }
 .privacy-heading h1 { color: var(--color-ink); margin: 0; font-size: 2.5rem; line-height: 1.4; }
@@ -138,7 +146,7 @@ button.text-link { background: none; border: 0; }
   .service-item:hover, .service-item:focus-within, .service-item:hover .service-icon, .footer-bottom a:hover { transform: none; }
 }
 
-// Animate only the user-requested FAQ expansion, without measuring heights in JS.
+// تحريك فتح السؤال بطلب المستخدم دون قياس الارتفاع في JavaScript. | Animate user-requested FAQ expansion without JS height measurement.
 @supports (interpolate-size: allow-keywords) and selector(::details-content) {
   .faq-item { interpolate-size: allow-keywords; }
   .faq-item::details-content { block-size: 0; opacity: 0; overflow: clip; transition: block-size 300ms cubic-bezier(.2,.65,.3,1), opacity 220ms ease, content-visibility 300ms allow-discrete; }

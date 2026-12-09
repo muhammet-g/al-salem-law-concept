@@ -1,3 +1,4 @@
+// التواصل والنموذج وحالات الحقول | Contact, form and field states
 .contact { background: var(--color-paper); color: var(--color-text); }
 .contact-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 2rem; align-items: start; }
 .contact-intro .section-title { color: var(--color-paper); }
@@ -72,7 +73,7 @@
 .language-dialog { border: 1px solid var(--color-divider); border-radius: 1.75rem; box-shadow: 0 24px 90px #30483d30; }
 @media (max-width: 48rem) { .contact-intro, .consultation-panel { padding: 1.5rem; } .contact-grid { gap: 1rem; } }
 
-// Progressive native picker styling; other browsers retain their accessible select.
+// تحسين تدريجي للقائمة الأصلية؛ المتصفحات الأخرى تحتفظ بقائمتها المتاحة. | Progressively style the native picker; other browsers retain their accessible select.
 @supports (appearance: base-select) {
   #demo-service, #demo-service::picker(select) { appearance: base-select; }
   #demo-service { display: flex; align-items: center; justify-content: space-between; gap: .75rem; text-align: start; font: inherit; font-size: 1rem; line-height: 1.6; white-space: normal; }
@@ -92,7 +93,7 @@
   @starting-style { #demo-service:open::picker(select) { opacity: 0; transform: translateY(6px) scale(.98); } }
 }
 
-// Two balanced columns on wide screens; the contact card follows the form when stacked.
+// عمودان للشاشات الواسعة؛ تظهر بيانات التواصل بعد النموذج عند التكديس. | Two columns on wide screens; contact details follow the form when stacked.
 .contact-grid { grid-template-areas: 'intro form' 'details form'; grid-template-rows: auto 1fr; align-items: stretch; }
 .contact-intro { grid-area: intro; }
 .consultation-panel { grid-area: form; }

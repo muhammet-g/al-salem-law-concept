@@ -1,5 +1,7 @@
 import { validateField } from '../lib/validation.js';
 
+// تحقق محلي وإدارة حالات النموذج؛ لا توجد عملية إرسال شبكي.
+// Local validation and form state management; no network submission occurs.
 export function initConsultation() {
   const form = document.querySelector('#consultation-form');
   if (!form) return { isDirty: () => false };
@@ -18,6 +20,7 @@ export function initConsultation() {
   const touched = new Set();
   let attempted = false;
 
+  // اربط رسالة الخطأ بالحقل لقارئات الشاشة. | Associate each field error with its control for assistive technology.
   const showFieldError = (key) => {
     const control = fields[key];
     const messageKey = validateField(key, control, serviceKeys);
@@ -29,6 +32,7 @@ export function initConsultation() {
     return messageKey;
   };
 
+  // ملخص أخطاء قابل للتركيز بروابط إلى الحقول المتأثرة. | Focusable error summary linking to affected fields.
   const updateSummary = () => {
     errorList.replaceChildren();
     for (const key of keys) {
@@ -46,6 +50,7 @@ export function initConsultation() {
     return !summary.hidden;
   };
 
+  // مسح القيم وحالات التحقق معًا، دون تخزين مدخلات. | Clear values and validation state together without storing entries.
   const reset = () => {
     form.reset();
     touched.clear();
@@ -63,6 +68,7 @@ export function initConsultation() {
     }
   };
 
+  // الإكمال يراجع المدخلات ثم يمسحها ويعرض نتيجة تجريبية فقط. | Completion validates, clears entries and shows a demo result only.
   const complete = () => {
     if (button.disabled) return;
     attempted = true;
@@ -103,6 +109,7 @@ export function initConsultation() {
     });
   }
 
+  // أعلن الخدمة المختارة دون تغيير بقية مدخلات المستخدم. | Announce the selected service without replacing other entries.
   const announceService = () => {
     const title = copy.services[fields.service.value];
     selection.textContent = title ? copy.selected.replace('{service}', title) : '';
@@ -123,10 +130,11 @@ export function initConsultation() {
     requestAnimationFrame(() => document.querySelector('#consultation-form-title').focus({ preventScroll: true }));
   });
 
+  // لا تستعد المدخلات الشخصية عند الرجوع من ذاكرة التنقل. | Do not restore personal entries from the navigation cache.
   window.addEventListener('pagehide', () => {
     reset(); success.hidden = true; fieldset.hidden = false; actions.hidden = false;
   });
-  // No submit control and no field names exist. Without JS the fieldset stays disabled.
+  // تفعيل الحقول بعد ربط المعالجات فقط؛ تبقى معطلة دون JavaScript. | Enable fields only after handlers are attached; they stay disabled without JavaScript.
   fieldset.disabled = false;
   button.disabled = false;
   return { isDirty: () => keys.some((key) => key === 'consent' ? fields[key].checked : fields[key].value.trim() !== '') };

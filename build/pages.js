@@ -3,8 +3,10 @@ import { renderHeader, renderFooter, renderPrivacy, escapeHTML, pagePath } from 
 import { renderHome } from './home.js';
 import { renderHero } from './hero.js';
 
-// Render shared components at build time: the final HTML needs no JavaScript to read.
+// توليد المحتوى وقت البناء؛ عدّل النصوص في src/content والقوالب في build، لا ملفات dist.
+// Render content at build time; edit src/content and build templates, not generated dist files.
 export function pages() {
+  // أصل النطاق فقط لتوليد روابط اللغات والروابط الأساسية الصحيحة. | Use only the site origin for canonical and language URLs.
   const siteURL = process.env.SITE_URL?.trim();
   const origin = siteURL ? new URL(siteURL) : null;
   if (origin && (!['http:', 'https:'].includes(origin.protocol) || origin.username || origin.password || origin.pathname !== '/' || origin.search || origin.hash)) {

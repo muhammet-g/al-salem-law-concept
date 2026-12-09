@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
   <head>
+    <!-- بيانات الصفحة والموارد؛ النصوص من src/content وتُحقن عبر build/pages.js. | Page metadata and assets; copy comes from src/content via build/pages.js. -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, follow" />
@@ -15,16 +16,21 @@
     <link rel="alternate" hreflang="en" href="/en/" vite-ignore />
     <link rel="preload" href="/fonts/ibm-plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/ibm-plex-arabic-600.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- تحميل التنسيق قبل JavaScript يمنع ظهور الصفحة دون تنسيق. | Load CSS before JavaScript to prevent an unstyled first paint. -->
     <link rel="stylesheet" href="/src/styles/main.scss" />
     <script type="module" src="/src/main.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+    <!-- الترويسة والتنقل المشتركان؛ أبقِ علامة الحقن التالية كما هي. | Shared header and navigation; preserve the injection marker below. -->
     <!-- SITE_HEADER -->
     <main id="main" tabindex="-1">
+      <!-- الواجهة الافتتاحية: العنوان والصورة والإجراء الأساسي. | Hero: headline, image and primary action. -->
       <!-- HERO -->
+      <!-- أقسام الرئيسية بالترتيب المعتمد؛ تُولّد من build/home.js. | Approved homepage sections, rendered by build/home.js. -->
       <!-- PAGE_CONTENT -->
     </main>
+    <!-- التذييل والإفصاح عن المشروع التصوّري. | Footer and concept-project disclosure. -->
     <!-- SITE_FOOTER -->
   </body>
 </html>

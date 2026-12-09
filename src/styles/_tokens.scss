@@ -1,4 +1,4 @@
-// Warm ivory, softened forest and muted brass.
+// مرجع الهوية: عدّل الألوان والخطوط والمسافات هنا. | Identity source: edit colors, fonts and spacing here.
 :root {
   --color-ink: #30483d;
   --color-ink-secondary: #405c4e;
@@ -57,7 +57,7 @@ html[lang='ar'] { --font-numerals: var(--font-arabic); }
   font-display: swap;
 }
 
-// Match line metrics before swap; size adjustment keeps the English hero line breaks.
+// ضبط الخط البديل يحافظ على الأسطر قبل تحميل الخط الأصلي. | Match fallback metrics to preserve line breaks before the font loads.
 @font-face { font-family: 'Plex Latin Fallback'; src: local('Arial'); font-weight: 100 500; size-adjust: 102.03%; ascent-override: 100.46%; descent-override: 26.95%; line-gap-override: 0%; }
 @font-face { font-family: 'Plex Latin Fallback'; src: local('Arial Bold'); font-weight: 600 700; size-adjust: 95.80%; ascent-override: 106.99%; descent-override: 28.71%; line-gap-override: 0%; }
 @font-face { font-family: 'IBM Plex Arabic UI'; src: url('/fonts/ibm-plex-arabic-ui-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }

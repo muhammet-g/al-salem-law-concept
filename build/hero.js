@@ -1,5 +1,7 @@
 import { escapeHTML } from './shared.js';
 
+// فواصل العنوان تختلف حسب اللغة؛ الصورة مشتركة بأحجام متجاوبة.
+// Headline breaks follow the language; the shared image uses responsive sources.
 export function renderHero(copy, lang) {
   const t = (key) => escapeHTML(copy[key]);
   const title = copy['hero.h1'].split(lang === 'ar' ? /(?<=،)\s+/ : /(?<=\.)\s+/).map((line) => `<span>${escapeHTML(line)}</span>`).join(' ');

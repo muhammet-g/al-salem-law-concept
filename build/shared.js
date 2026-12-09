@@ -1,8 +1,11 @@
 export const services = ['corporate', 'contracts', 'disputes', 'employment', 'real-estate', 'advice'];
 export const pagePath = (lang, privacy = false) => `${lang === 'en' ? '/en/' : '/'}${privacy ? 'privacy.html' : ''}`;
+// ترميز النصوص قبل إدراجها في HTML؛ لا تستخدمه لإدراج HTML خام. | Escape text before HTML insertion; this is not a raw-HTML renderer.
 export const escapeHTML = (value) => String(value).replace(/[&<>"']/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 export const arrow = '<svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>';
 
+// ترويسة مشتركة للغتين؛ روابط الخصوصية تعود إلى أقسام الرئيسية.
+// Shared bilingual header; navigation from privacy pages points back to homepage sections.
 export function renderHeader(copy, lang, privacy) {
   const t = (key) => escapeHTML(copy[key]);
   const home = pagePath(lang);
@@ -31,6 +34,8 @@ export function renderHeader(copy, lang, privacy) {
     </div></header>`;
 }
 
+// تذييل مشترك يتضمن الإفصاح وروابط الخصوصية واللغة.
+// Shared footer containing disclosure, privacy and language links.
 export function renderFooter(copy, lang, privacy) {
   const t = (key) => escapeHTML(copy[key]);
   const home = pagePath(lang);
@@ -44,6 +49,8 @@ export function renderFooter(copy, lang, privacy) {
   </div></footer>`;
 }
 
+// أقسام الخصوصية تأتي من نفس معرفات المحتوى في اللغتين.
+// Privacy sections use matching content keys in both languages.
 export function renderPrivacy(copy, lang) {
   const t = (key) => escapeHTML(copy[key]);
   return `<article class="privacy-page container" id="privacy-main">

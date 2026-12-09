@@ -1,4 +1,5 @@
-﻿// Native transform animations preserve the original distances, timing and stagger.
+// حركة دخول وعدادات؛ تتوقف عند تقليل الحركة أو مغادرة الصفحة.
+// Entrance animations and counters; stop when reduced motion is requested or the page is left.
 export function initMotion() {
   const media = window.matchMedia('(prefers-reduced-motion: no-preference)');
   const counters = [...document.querySelectorAll('[data-count]')];
@@ -10,11 +11,12 @@ export function initMotion() {
   let frame;
   const ease = 'cubic-bezier(.215,.61,.355,1)';
   const animate = (element, distance, duration, delay = 0) => {
-    // Independent translate composes with the CSS hover transform instead of fighting it.
+    // translate مستقل حتى لا يتعارض مع transform في CSS. | Independent translate avoids conflicting with CSS transforms.
     const animation = element.animate([{ translate: `0 ${distance}px` }, { translate: '0 0' }], { duration, delay, easing: ease });
     animations.add(animation);
     animation.finished.then(() => animations.delete(animation), () => animations.delete(animation));
   };
+  // إطار واحد يحدّث العدادات النشطة فقط. | A single frame loop updates only active counters.
   const tick = (now) => {
     for (const [element, state] of activeCounters) {
       const progress = Math.min(1, (now - state.start) / 1100);
@@ -30,6 +32,7 @@ export function initMotion() {
     }
     frame = activeCounters.size ? requestAnimationFrame(tick) : undefined;
   };
+  // أوقف المراقبين والحركة، وأظهر الأرقام النهائية. | Stop observers and animations, and expose final counter values.
   const stop = () => {
     counterObserver?.disconnect();
     revealObserver?.disconnect();
@@ -43,6 +46,7 @@ export function initMotion() {
       if (element.dataset.counted) element.dataset.countComplete = 'true';
     });
   };
+  // شغّل الحركة المسموحة فقط، مع عدم إعادة العناصر التي ظهرت. | Start only permitted motion without replaying revealed elements.
   const start = () => {
     if (!media.matches) return;
     counterObserver = new IntersectionObserver((entries) => {
