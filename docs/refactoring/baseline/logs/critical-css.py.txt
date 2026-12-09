@@ -1,0 +1,8 @@
+PASS 5173 /: styled first paint; shift sum 0.000000
+PASS 5173 /en/: styled first paint; shift sum 0.000041
+PASS 5173 /privacy.html: styled first paint; shift sum 0.000000
+PASS 5173 /en/privacy.html: styled first paint; shift sum 0.000041
+PASS 4173 /: styled first paint; shift sum 0.000000
+PASS 4173 /en/: styled first paint; shift sum 0.000041
+PASS 4173 /privacy.html: styled first paint; shift sum 0.000000
+PASS 4173 /en/privacy.html: styled first paint; shift sum 0.000041

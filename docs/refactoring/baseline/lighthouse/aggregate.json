@@ -1,0 +1,138 @@
+[
+  {
+    "page": "ar-home",
+    "device": "mobile",
+    "performance": [
+      95,
+      99,
+      98
+    ],
+    "medianPerformance": 98,
+    "fcp": 1020,
+    "lcp": 1812,
+    "tbt": 138,
+    "maxCLS": 0,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66
+  },
+  {
+    "page": "ar-home",
+    "device": "desktop",
+    "performance": [
+      100,
+      100,
+      100
+    ],
+    "medianPerformance": 100,
+    "fcp": 316,
+    "lcp": 414,
+    "tbt": 0,
+    "maxCLS": 0,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66
+  },
+  {
+    "page": "en-home",
+    "device": "mobile",
+    "performance": [
+      99,
+      99,
+      98
+    ],
+    "medianPerformance": 99,
+    "fcp": 1084,
+    "lcp": 1658,
+    "tbt": 88.0,
+    "maxCLS": 0,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66
+  },
+  {
+    "page": "en-home",
+    "device": "desktop",
+    "performance": [
+      100,
+      100,
+      100
+    ],
+    "medianPerformance": 100,
+    "fcp": 336,
+    "lcp": 392,
+    "tbt": 0,
+    "maxCLS": 0.0002307284937427307,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66
+  },
+  {
+    "page": "ar-privacy",
+    "device": "mobile",
+    "performance": [
+      100,
+      100,
+      100
+    ],
+    "medianPerformance": 100,
+    "fcp": 760,
+    "lcp": 760,
+    "tbt": 4,
+    "maxCLS": 0,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 63
+  },
+  {
+    "page": "ar-privacy",
+    "device": "desktop",
+    "performance": [
+      100,
+      100,
+      100
+    ],
+    "medianPerformance": 100,
+    "fcp": 268,
+    "lcp": 268,
+    "tbt": 0,
+    "maxCLS": 0,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 63
+  },
+  {
+    "page": "en-privacy",
+    "device": "mobile",
+    "performance": [
+      100,
+      100,
+      100
+    ],
+    "medianPerformance": 100,
+    "fcp": 756,
+    "lcp": 756,
+    "tbt": 0,
+    "maxCLS": 0,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 63
+  },
+  {
+    "page": "en-privacy",
+    "device": "desktop",
+    "performance": [
+      100,
+      100,
+      100
+    ],
+    "medianPerformance": 100,
+    "fcp": 268,
+    "lcp": 268,
+    "tbt": 0,
+    "maxCLS": 0,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 63
+  }
+]

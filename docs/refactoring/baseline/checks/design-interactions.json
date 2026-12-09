@@ -1,0 +1,31 @@
+{
+  "languages": [
+    {
+      "language": "ar",
+      "counters_once_reduced_motion_sections_keyboard_language_footer": "passed"
+    },
+    {
+      "language": "en",
+      "counters_once_reduced_motion_sections_keyboard_language_footer": "passed"
+    }
+  ],
+  "console_errors": [],
+  "contrast": [
+    {
+      "route": "/",
+      "visible_text_and_hover": "passed"
+    },
+    {
+      "route": "/en/",
+      "visible_text_and_hover": "passed"
+    },
+    {
+      "route": "/privacy.html",
+      "visible_text_and_hover": "passed"
+    },
+    {
+      "route": "/en/privacy.html",
+      "visible_text_and_hover": "passed"
+    }
+  ]
+}

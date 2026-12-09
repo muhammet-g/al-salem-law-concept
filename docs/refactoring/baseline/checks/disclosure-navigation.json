@@ -1,0 +1,98 @@
+[
+  {
+    "language": "ar",
+    "width": 320,
+    "faq_heights": {
+      "closed": 66.390625,
+      "during_open": 145.375,
+      "open": 174.171875,
+      "during_close": 95.21875
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  },
+  {
+    "language": "ar",
+    "width": 390,
+    "faq_heights": {
+      "closed": 66.390625,
+      "during_open": 126.546875,
+      "open": 143.578125,
+      "during_close": 85.109375
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  },
+  {
+    "language": "ar",
+    "width": 768,
+    "faq_heights": {
+      "closed": 66.390625,
+      "during_open": 101.65625,
+      "open": 112.984375,
+      "during_close": 77.6875
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  },
+  {
+    "language": "ar",
+    "width": 1440,
+    "faq_heights": {
+      "closed": 66.390625,
+      "during_open": 103.671875,
+      "open": 112.984375,
+      "during_close": 76.65625
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  },
+  {
+    "language": "en",
+    "width": 320,
+    "faq_heights": {
+      "closed": 98.78125,
+      "during_open": 188.84375,
+      "open": 226.96875,
+      "during_close": 133.09375
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  },
+  {
+    "language": "en",
+    "width": 390,
+    "faq_heights": {
+      "closed": 98.78125,
+      "during_open": 172.125,
+      "open": 198.921875,
+      "during_close": 123.0625
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  },
+  {
+    "language": "en",
+    "width": 768,
+    "faq_heights": {
+      "closed": 66.390625,
+      "during_open": 124.078125,
+      "open": 138.484375,
+      "during_close": 82.265625
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  },
+  {
+    "language": "en",
+    "width": 1440,
+    "faq_heights": {
+      "closed": 66.390625,
+      "during_open": 98.640625,
+      "open": 110.4375,
+      "during_close": 78.203125
+    },
+    "picker_entry_exit": "passed",
+    "footer_clearance": "passed"
+  }
+]

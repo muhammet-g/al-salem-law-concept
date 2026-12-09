@@ -1,0 +1,11 @@
+{
+  "git_ref": "af24e4ecc378a58cc26aadb95c2a018169b2535d",
+  "branch": "main",
+  "initial_worktree_clean": true,
+  "client_date": "2026-12-09",
+  "captured_utc": "2026-12-09T12:34:24.608364+00:00",
+  "source_files": 39,
+  "protected_document_files": 76,
+  "node": "v24.19.0",
+  "phase": "A - audit and planning only"
+}

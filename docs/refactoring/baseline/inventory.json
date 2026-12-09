@@ -1,0 +1,218 @@
+[
+  {
+    "file": "build/consultation.js",
+    "lines": 50,
+    "max_line_length": 697,
+    "lines_over_160": 11
+  },
+  {
+    "file": "build/hero.js",
+    "lines": 16,
+    "max_line_length": 789,
+    "lines_over_160": 2
+  },
+  {
+    "file": "build/home.js",
+    "lines": 53,
+    "max_line_length": 413,
+    "lines_over_160": 13
+  },
+  {
+    "file": "build/optimize-assets.py",
+    "lines": 23,
+    "max_line_length": 176,
+    "lines_over_160": 1
+  },
+  {
+    "file": "build/pages.js",
+    "lines": 39,
+    "max_line_length": 202,
+    "lines_over_160": 3
+  },
+  {
+    "file": "build/shared.js",
+    "lines": 60,
+    "max_line_length": 965,
+    "lines_over_160": 8
+  },
+  {
+    "file": "en/index.html",
+    "lines": 35,
+    "max_line_length": 196,
+    "lines_over_160": 2
+  },
+  {
+    "file": "en/privacy.html",
+    "lines": 31,
+    "max_line_length": 207,
+    "lines_over_160": 3
+  },
+  {
+    "file": "index.html",
+    "lines": 36,
+    "max_line_length": 186,
+    "lines_over_160": 2
+  },
+  {
+    "file": "package-lock.json",
+    "lines": 1266,
+    "max_line_length": 126,
+    "lines_over_160": 0
+  },
+  {
+    "file": "package.json",
+    "lines": 19,
+    "max_line_length": 47,
+    "lines_over_160": 0
+  },
+  {
+    "file": "privacy.html",
+    "lines": 32,
+    "max_line_length": 181,
+    "lines_over_160": 3
+  },
+  {
+    "file": "src/content/ar.json",
+    "lines": 217,
+    "max_line_length": 362,
+    "lines_over_160": 11
+  },
+  {
+    "file": "src/content/en.json",
+    "lines": 217,
+    "max_line_length": 450,
+    "lines_over_160": 21
+  },
+  {
+    "file": "src/lib/validation.js",
+    "lines": 27,
+    "max_line_length": 137,
+    "lines_over_160": 0
+  },
+  {
+    "file": "src/main.js",
+    "lines": 22,
+    "max_line_length": 179,
+    "lines_over_160": 1
+  },
+  {
+    "file": "src/modules/consultation.js",
+    "lines": 141,
+    "max_line_length": 156,
+    "lines_over_160": 0
+  },
+  {
+    "file": "src/modules/language.js",
+    "lines": 35,
+    "max_line_length": 233,
+    "lines_over_160": 2
+  },
+  {
+    "file": "src/modules/motion.js",
+    "lines": 93,
+    "max_line_length": 213,
+    "lines_over_160": 1
+  },
+  {
+    "file": "src/modules/sections.js",
+    "lines": 40,
+    "max_line_length": 154,
+    "lines_over_160": 0
+  },
+  {
+    "file": "src/styles/_forms.scss",
+    "lines": 117,
+    "max_line_length": 360,
+    "lines_over_160": 9
+  },
+  {
+    "file": "src/styles/_sections.scss",
+    "lines": 154,
+    "max_line_length": 435,
+    "lines_over_160": 19
+  },
+  {
+    "file": "src/styles/_tokens.scss",
+    "lines": 64,
+    "max_line_length": 194,
+    "lines_over_160": 2
+  },
+  {
+    "file": "src/styles/main.scss",
+    "lines": 138,
+    "max_line_length": 395,
+    "lines_over_160": 13
+  },
+  {
+    "file": "tests/browser-checks.py",
+    "lines": 155,
+    "max_line_length": 278,
+    "lines_over_160": 3
+  },
+  {
+    "file": "tests/critical-css.py",
+    "lines": 41,
+    "max_line_length": 339,
+    "lines_over_160": 2
+  },
+  {
+    "file": "tests/design-interactions.py",
+    "lines": 102,
+    "max_line_length": 182,
+    "lines_over_160": 2
+  },
+  {
+    "file": "tests/disclosure-navigation.py",
+    "lines": 51,
+    "max_line_length": 193,
+    "lines_over_160": 2
+  },
+  {
+    "file": "tests/performance-audit.mjs",
+    "lines": 39,
+    "max_line_length": 715,
+    "lines_over_160": 3
+  },
+  {
+    "file": "tests/performance-regression.py",
+    "lines": 23,
+    "max_line_length": 170,
+    "lines_over_160": 1
+  },
+  {
+    "file": "tests/performance-report.py",
+    "lines": 76,
+    "max_line_length": 2151,
+    "lines_over_160": 22
+  },
+  {
+    "file": "tests/performance-trace.py",
+    "lines": 61,
+    "max_line_length": 366,
+    "lines_over_160": 7
+  },
+  {
+    "file": "tests/picker-checks.py",
+    "lines": 22,
+    "max_line_length": 200,
+    "lines_over_160": 3
+  },
+  {
+    "file": "tests/reveal-motion.py",
+    "lines": 51,
+    "max_line_length": 132,
+    "lines_over_160": 0
+  },
+  {
+    "file": "tests/validation.test.js",
+    "lines": 37,
+    "max_line_length": 158,
+    "lines_over_160": 0
+  },
+  {
+    "file": "vite.config.js",
+    "lines": 19,
+    "max_line_length": 92,
+    "lines_over_160": 0
+  }
+]

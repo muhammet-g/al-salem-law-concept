@@ -19,3 +19,23 @@ docs/design/art-direction/references/
 docs/design/checks/*
 !docs/design/checks/performance-css-fix.json
 !docs/design/checks/browser-checks.json
+
+# Keep regression fixtures and compact evidence; raw review output stays local.
+docs/refactoring/developer-learning-guide.md
+docs/refactoring/baseline/screenshots/
+docs/refactoring/baseline/visual/*.html
+docs/refactoring/baseline/lighthouse/*
+!docs/refactoring/baseline/lighthouse/summary.json
+!docs/refactoring/baseline/lighthouse/aggregate.json
+docs/refactoring/after/*
+!docs/refactoring/after/*.json
+!docs/refactoring/after/performance-comparison.md
+!docs/refactoring/after/checks/
+!docs/refactoring/after/logs/
+!docs/refactoring/after/lighthouse/
+docs/refactoring/after/lighthouse/*
+!docs/refactoring/after/lighthouse/summary.json
+!docs/refactoring/after/reference-traces/
+docs/refactoring/after/reference-traces/*
+!docs/refactoring/after/reference-traces/metadata.json
+!docs/refactoring/after/reference-traces/summary.json
