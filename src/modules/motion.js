@@ -12,7 +12,12 @@ export function initMotion() {
   const ease = 'cubic-bezier(.215,.61,.355,1)';
   const animate = (element, distance, duration, delay = 0) => {
     // translate مستقل حتى لا يتعارض مع transform في CSS. | Independent translate avoids conflicting with CSS transforms.
-    const animation = element.animate([{ translate: `0 ${distance}px` }, { translate: '0 0' }], { duration, delay, easing: ease });
+    // ثبّت إطار البداية خلال التأخير لتجنب القفزة عند بدء دور العنصر.
+    // Hold the first keyframe during the delay to prevent a jump when the element's turn starts.
+    const animation = element.animate(
+      [{ translate: `0 ${distance}px` }, { translate: '0 0' }],
+      { duration, delay, easing: ease, fill: 'backwards' },
+    );
     animations.add(animation);
     animation.finished.then(() => animations.delete(animation), () => animations.delete(animation));
   };
