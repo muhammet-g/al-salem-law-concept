@@ -13,9 +13,9 @@
   --font-arabic: 'IBM Plex Sans Arabic', sans-serif;
   --font-latin: 'IBM Plex Sans', 'Plex Latin Fallback', sans-serif;
   --font-numerals: var(--font-latin);
-  --space-1: .25rem;
-  --space-2: .5rem;
-  --space-3: .75rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
   --space-4: 1rem;
   --space-5: 1.25rem;
   --space-6: 1.5rem;
@@ -28,10 +28,12 @@
   --radius-card: 1.5rem;
   --content-max: 76rem;
   --page-gutter: clamp(1.25rem, 4vw, 4rem);
-  --transition-fast: 220ms cubic-bezier(.2, .65, .3, 1);
+  --transition-fast: 220ms cubic-bezier(0.2, 0.65, 0.3, 1);
 }
 
-html[lang='ar'] { --font-numerals: var(--font-arabic); }
+html[lang='ar'] {
+  --font-numerals: var(--font-arabic);
+}
 
 @font-face {
   font-family: 'IBM Plex Sans Arabic';
@@ -58,7 +60,33 @@ html[lang='ar'] { --font-numerals: var(--font-arabic); }
 }
 
 // ضبط الخط البديل يحافظ على الأسطر قبل تحميل الخط الأصلي. | Match fallback metrics to preserve line breaks before the font loads.
-@font-face { font-family: 'Plex Latin Fallback'; src: local('Arial'); font-weight: 100 500; size-adjust: 102.03%; ascent-override: 100.46%; descent-override: 26.95%; line-gap-override: 0%; }
-@font-face { font-family: 'Plex Latin Fallback'; src: local('Arial Bold'); font-weight: 600 700; size-adjust: 95.80%; ascent-override: 106.99%; descent-override: 28.71%; line-gap-override: 0%; }
-@font-face { font-family: 'IBM Plex Arabic UI'; src: url('/fonts/ibm-plex-arabic-ui-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'IBM Plex Arabic UI'; src: url('/fonts/ibm-plex-arabic-ui-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face {
+  font-family: 'Plex Latin Fallback';
+  src: local('Arial');
+  font-weight: 100 500;
+  size-adjust: 102.03%;
+  ascent-override: 100.46%;
+  descent-override: 26.95%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Plex Latin Fallback';
+  src: local('Arial Bold');
+  font-weight: 600 700;
+  size-adjust: 95.8%;
+  ascent-override: 106.99%;
+  descent-override: 28.71%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'IBM Plex Arabic UI';
+  src: url('/fonts/ibm-plex-arabic-ui-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Arabic UI';
+  src: url('/fonts/ibm-plex-arabic-ui-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
