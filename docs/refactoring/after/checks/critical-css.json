@@ -1,0 +1,58 @@
+[
+  {
+    "port": 5173,
+    "route": "/",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 0
+  },
+  {
+    "port": 5173,
+    "route": "/en/",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 4.137170562997986e-05
+  },
+  {
+    "port": 5173,
+    "route": "/privacy.html",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 0
+  },
+  {
+    "port": 5173,
+    "route": "/en/privacy.html",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 4.137170562997986e-05
+  },
+  {
+    "port": 4173,
+    "route": "/",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 0
+  },
+  {
+    "port": 4173,
+    "route": "/en/",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 4.137170562997986e-05
+  },
+  {
+    "port": 4173,
+    "route": "/privacy.html",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 0
+  },
+  {
+    "port": 4173,
+    "route": "/en/privacy.html",
+    "application_js_delay_ms": 1500,
+    "styled_at_first_paint": true,
+    "layout_shift_sum": 4.137170562997986e-05
+  }
+]

@@ -1,0 +1,1 @@
+PASS: picker keyboard, mouse, dismissal and popup bounds in both languages at 320 and 1440px.

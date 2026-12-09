@@ -1,0 +1,1 @@
+PASS: bilingual counters, section tracking, keyboard, language position, reduced motion and footer clearance.

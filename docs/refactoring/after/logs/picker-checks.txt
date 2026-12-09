@@ -1,0 +1,4 @@
+  File "<string>", line 2
+    ﻿from pathlib import Path
+    ^
+SyntaxError: invalid non-printable character U+FEFF

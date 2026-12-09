@@ -1,0 +1,14 @@
+{
+  "staticPages": 4,
+  "interactiveCases": 4,
+  "states": [
+    "normal",
+    "focus",
+    "hover",
+    "faq-open",
+    "invalid",
+    "picker-open",
+    "dialog"
+  ],
+  "result": "identical"
+}

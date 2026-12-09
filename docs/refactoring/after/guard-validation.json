@@ -1,0 +1,25 @@
+{
+  "knownNativeDisclosureAccepted": true,
+  "negativeCases": [
+    {
+      "case": "other-target",
+      "unexpectedFailureDetected": true
+    },
+    {
+      "case": "other-property",
+      "unexpectedFailureDetected": true
+    },
+    {
+      "case": "other-reason",
+      "unexpectedFailureDetected": true
+    },
+    {
+      "case": "missing-begin",
+      "unexpectedFailureDetected": true
+    },
+    {
+      "case": "stale-source-manifest",
+      "rejected": true
+    }
+  ]
+}

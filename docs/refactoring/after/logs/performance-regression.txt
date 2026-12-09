@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\موقع محامي\tests\performance-regression.py", line 40, in <module>
+    assert not failures, (case["id"], failures[:1])
+           ^^^^^^^^^^^^
+AssertionError: ('ar-home-mobile-normal', [{'args': {'data': {'compositeFailed': 8192, 'unsupportedProperties': ['content-visibility']}}, 'cat': 'blink.animations,devtools.timeline,benchmark,rail', 'id2': {'local': '0x3d'}, 'name': 'Animation', 'ph': 'n', 'pid': 286864, 'tid': 288688, 'ts': 538708732730}])

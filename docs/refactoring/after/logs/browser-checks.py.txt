@@ -1,0 +1,1 @@
+PASS: 24 route/viewport checks; bilingual interactions, privacy, no-JS and internal links.

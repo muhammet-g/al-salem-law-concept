@@ -1,0 +1,4 @@
+{"id": "ar-home-mobile-normal", "loadShiftSum": 0.0006703636422431243, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 1.046}
+{"id": "ar-home-desktop-normal", "loadShiftSum": 0.001572463937045793, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.221}
+{"id": "en-home-mobile-normal", "loadShiftSum": 0, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 1.039}
+{"id": "en-home-desktop-normal", "loadShiftSum": 0.00013546984903540263, "postLoadShiftSum": 0, "forcedLayoutCount": 2, "forcedLayoutMs": 0.571}

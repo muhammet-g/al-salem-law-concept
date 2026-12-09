@@ -1,0 +1,1 @@
+PASS: four static DOM/attribute contracts and seven interactive CSS states in both languages at 320/1440px.

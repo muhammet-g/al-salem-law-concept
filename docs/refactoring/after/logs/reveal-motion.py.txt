@@ -1,0 +1,1 @@
+PASS: delayed cards hold their starting position on scroll/reload; final styles and reduced motion remain intact.

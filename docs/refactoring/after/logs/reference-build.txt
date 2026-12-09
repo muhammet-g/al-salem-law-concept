@@ -1,0 +1,14 @@
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 14 modules transformed.
+rendering chunks...
+computing gzip size...
+.refactor-reference-r31uaqeh/dist/en/privacy.html            10.37 kB │ gzip: 3.67 kB
+.refactor-reference-r31uaqeh/dist/privacy.html               12.56 kB │ gzip: 3.95 kB
+.refactor-reference-r31uaqeh/dist/en/index.html              29.17 kB │ gzip: 7.96 kB
+.refactor-reference-r31uaqeh/dist/index.html                 33.20 kB │ gzip: 8.27 kB
+.refactor-reference-r31uaqeh/dist/assets/main-BV5SaR2k.css   32.26 kB │ gzip: 6.80 kB
+.refactor-reference-r31uaqeh/dist/assets/motion-C8RMQ8Cl.js   2.04 kB │ gzip: 0.96 kB
+.refactor-reference-r31uaqeh/dist/assets/main-BfaeYorw.js     8.36 kB │ gzip: 3.36 kB
+
+✓ built in 499ms

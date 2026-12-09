@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ar-home-mobile-normal",
+    "loadCLS": 0.0006703636422431243,
+    "nonCompositedNativeDisclosure": [
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "content-visibility"
+        ]
+      },
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "height"
+        ]
+      }
+    ],
+    "browser": "158.0.4370.61"
+  },
+  {
+    "id": "ar-home-desktop-normal",
+    "loadCLS": 0.001572463937045793,
+    "nonCompositedNativeDisclosure": [
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "content-visibility"
+        ]
+      },
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "height"
+        ]
+      }
+    ],
+    "browser": "158.0.4370.61"
+  },
+  {
+    "id": "en-home-mobile-normal",
+    "loadCLS": 0,
+    "nonCompositedNativeDisclosure": [
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "content-visibility"
+        ]
+      },
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "height"
+        ]
+      }
+    ],
+    "browser": "158.0.4370.61"
+  },
+  {
+    "id": "en-home-desktop-normal",
+    "loadCLS": 0.00013546984903540263,
+    "nonCompositedNativeDisclosure": [
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "content-visibility"
+        ]
+      },
+      {
+        "compositeFailed": 8192,
+        "unsupportedProperties": [
+          "height"
+        ]
+      }
+    ],
+    "browser": "158.0.4370.61"
+  }
+]

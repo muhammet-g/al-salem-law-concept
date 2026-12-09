@@ -1,0 +1,46 @@
+[
+  {
+    "file": "build/consultation.js",
+    "before": {
+      "conditionalExpressions": 10,
+      "maxConditionalNesting": 4
+    },
+    "after": {
+      "conditionalExpressions": 3,
+      "maxConditionalNesting": 1
+    }
+  },
+  {
+    "file": "build/home.js",
+    "before": {
+      "conditionalExpressions": 1,
+      "maxConditionalNesting": 1
+    },
+    "after": {
+      "conditionalExpressions": 1,
+      "maxConditionalNesting": 1
+    }
+  },
+  {
+    "file": "build/pages.js",
+    "before": {
+      "conditionalExpressions": 5,
+      "maxConditionalNesting": 1
+    },
+    "after": {
+      "conditionalExpressions": 2,
+      "maxConditionalNesting": 1
+    }
+  },
+  {
+    "file": "src/modules/sections.js",
+    "before": {
+      "conditionalExpressions": 0,
+      "maxConditionalNesting": 0
+    },
+    "after": {
+      "conditionalExpressions": 0,
+      "maxConditionalNesting": 0
+    }
+  }
+]

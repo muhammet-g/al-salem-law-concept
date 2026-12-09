@@ -1,0 +1,7 @@
+{
+  "ref": "af24e4ecc378a58cc26aadb95c2a018169b2535d",
+  "url": "http://127.0.0.1:4174",
+  "purpose": "same-browser check of original FAQ non-composited transitions",
+  "cases": "four home/device normal traces",
+  "captured_utc": "2026-12-09T13:26:35.102259+00:00"
+}
