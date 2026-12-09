@@ -1,0 +1,43 @@
+{
+  "issue": "CSS injected after initial HTML paint on Vite dev server",
+  "before_dev_desktop": {
+    "performance": 75,
+    "cls": 1
+  },
+  "after_desktop": [
+    {
+      "port": 5173,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "cls": 0,
+      "lcp_ms": 551.6848,
+      "tbt_ms": 0
+    },
+    {
+      "port": 4173,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "cls": 0,
+      "lcp_ms": 410.1504,
+      "tbt_ms": 0
+    }
+  ],
+  "source_change": "Blocking stylesheet link in all four HTML heads instead of importing CSS from JavaScript.",
+  "limits": "Local Lighthouse desktop tests; these are not field measurements.",
+  "source_hashes": {
+    "index.html": "4dd8ad796ae44cb95c581dc2e36e62bf455fa70ed4d917b3aa2d07ea48f2cc4e",
+    "en\\index.html": "1eaf4f831068d80fb09f81413bef201c7b4dd6a5a5378d906550caaf21b88a24",
+    "privacy.html": "75d90e28f9d48252823346257f38a6612495dedcd01466c35f8c797c3cefd8a4",
+    "en\\privacy.html": "de0a5406450189e9b5eadbbb6d24a82dee13815fb0ee335344f9c92e1ca976aa",
+    "src\\main.js": "9b6a5e7cce4164b4ef7fda970a5b665d5dd9bdd64dced76b2e94dc80d7864f17"
+  },
+  "live_regression": "Eight page/server combinations: styled first paint and layout shifts below 0.1 with application JavaScript delayed by 1500ms."
+}

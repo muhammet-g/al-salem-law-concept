@@ -1,0 +1,181 @@
+[
+  {
+    "url": "https://alsamirilaw.com/robots.txt",
+    "final": "https://alsamirilaw.com/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=UTF-8",
+    "sample": "User-agent: *\nAllow: /\nSitemap: https://alsamirilaw.com/sitemap.xml\n"
+  },
+  {
+    "url": "https://alsamirilaw.com/sitemap.xml",
+    "final": "https://alsamirilaw.com/sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://alsamirilaw.com/</loc></url>\n  <url><loc>https://alsamirilaw.com/about.html</loc></url>\n  <url><loc>https://alsamirilaw.com/afrad.html</loc></url>\n  <url><loc>https://alsamirilaw.com/aqar.html</loc></url>\n  <url><loc>https://alsamirilaw.com/bawsala.html</loc></url>\n  <url><loc>https://alsamirilaw.com/contact.html</loc></url>\n  <url><loc>https://alsamirilaw.com/dalil-ijar.html</loc></url>\n  <url><loc>https://alsamirilaw.com/dalil-muhasaba.html</loc></url>\n  <url><loc>https://alsamirilaw.com/dalil-mustakhlasat.html</loc></url>\n  <url><loc>https://alsamirilaw.com/dalil-tanfeeth.html</loc></url>\n  <url><loc>https://alsamirilaw.com/en.html</loc></url>\n  <url><loc>https://alsamirilaw.com/founder.html</loc></url>\n  <url><loc>https://alsamirilaw.com/imtithal.html</loc></url>\n  <url><loc>https://alsamirilaw.com/ishtirak.html</loc></url>\n  <url><loc>https://alsamirilaw.com/maarifa.html</loc></url>\n  <url><loc>https://alsamirilaw.com/mithaq.html</loc></url>\n  <url><loc>https://alsamirilaw.com/muhasaba.html</loc></url>\n  <url><loc>https://alsamirilaw.com/privacy.html</loc></url>\n  <url><loc>https://alsamirilaw.com/services.html</loc></url>\n  <url><loc>https://alsamirilaw.com/tahqiqat.html</loc></url>\n  <url><loc>https://alsamirilaw.com/tanfeeth.html</loc></url>\n  <url><lo"
+  },
+  {
+    "url": "https://taap.sa/robots.txt",
+    "final": "https://taap.sa/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "sample": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: https://taap.sa/sitemap.xml\n"
+  },
+  {
+    "url": "https://taap.sa/sitemap.xml",
+    "final": "https://taap.sa/sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n<url>\n<loc>https://taap.sa</loc>\n<xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://taap.sa\" />\n<xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://taap.sa/en\" />\n<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://taap.sa\" />\n<lastmod>2026-11-30T00:00:00.000Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>1</priority>\n</url>\n<url>\n<loc>https://taap.sa/en</loc>\n<xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://taap.sa\" />\n<xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://taap.sa/en\" />\n<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://taap.sa\" />\n<lastmod>2026-11-30T00:00:00.000Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.9</priority>\n</url>\n<url>\n<loc>https://taap.sa/about</loc>\n<xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://taap.sa/about\" />\n<xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://taap.sa/en/about\" />\n<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://taap.sa/about\" />\n<lastmod>2026-11-30T00:00:00.000Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n<url>\n<loc>https://taap.sa/en/about</loc>\n<xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://taap.sa/about\" />\n<xhtml:link rel=\"alternate\" hreflang=\"en\" href=\""
+  },
+  {
+    "url": "https://www.alsaqebi.com/robots.txt",
+    "final": "https://www.alsaqebi.com/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "sample": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nUser-Agent: Googlebot\nUser-Agent: Bingbot\nUser-Agent: Applebot\nUser-Agent: OAI-SearchBot\nUser-Agent: ChatGPT-User\nUser-Agent: PerplexityBot\nUser-Agent: Perplexity-User\nUser-Agent: Claude-SearchBot\nUser-Agent: Claude-User\nUser-Agent: DuckDuckBot\nUser-Agent: Meta-WebIndexer\nAllow: /\nDisallow: /api/\n\nUser-Agent: GPTBot\nUser-Agent: ClaudeBot\nUser-Agent: Google-Extended\nUser-Agent: Applebot-Extended\nUser-Agent: CCBot\nUser-Agent: meta-externalagent\nAllow: /\nDisallow: /api/\n\nHost: https://www.alsaqebi.com\nSitemap: https://www.alsaqebi.com/sitemap.xml\n"
+  },
+  {
+    "url": "https://www.alsaqebi.com/sitemap.xml",
+    "final": "https://www.alsaqebi.com/sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n<url>\n<loc>https://www.alsaqebi.com/</loc>\n<xhtml:link rel=\"alternate\" hreflang=\"ar-SA\" href=\"https://www.alsaqebi.com/\" />\n<xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.alsaqebi.com/en\" />\n<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.alsaqebi.com/\" />\n<lastmod>2026-11-23</lastmod>\n</url>\n<url>\n<loc>https://www.alsaqebi.com/about</loc>\n<xhtml:link rel=\"alternate\" hreflang=\"ar-SA\" href=\"https://www.alsaqebi.com/about\" />\n<xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.alsaqebi.com/en/about\" />\n<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.alsaqebi.com/about\" />\n<lastmod>2026-11-23</lastmod>\n</url>\n<url>\n<loc>https://www.alsaqebi.com/majed-alsaqebi</loc>\n<lastmod>2026-11-23</lastmod>\n</url>\n<url>\n<loc>https://www.alsaqebi.com/services</loc>\n<xhtml:link rel=\"alternate\" hreflang=\"ar-SA\" href=\"https://www.alsaqebi.com/services\" />\n<xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://www.alsaqebi.com/en/services\" />\n<xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.alsaqebi.com/services\" />\n<lastmod>2026-11-23</lastmod>\n</url>\n<url>\n<loc>https://www.alsaqebi.com/service-areas</loc>\n<lastmod>2026-11-23</lastmod>\n</url>\n<url>\n<loc>https://www.alsaqebi.com/in"
+  },
+  {
+    "url": "https://hamatunited.com/robots.txt",
+    "final": "https://hamatunited.com/robots.txt",
+    "status": 200,
+    "type": "text/plain",
+    "sample": "User-Agent: *\nDisallow:\n"
+  },
+  {
+    "url": "https://hamatunited.com/sitemap.xml",
+    "final": "https://hamatunited.com/sitemap_index.xml",
+    "status": 200,
+    "type": "text/xml; charset=UTF-8",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/css\" href=\"//hamatunited.com/wp-content/plugins/wordpress-seo/css/main-sitemap.css\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/post-sitemap.xml</loc>\n\t\t<lastmod>2025-05-05T05:34:08+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/page-sitemap.xml</loc>\n\t\t<lastmod>2026-07-12T15:53:23+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/faq-sitemap.xml</loc>\n\t\t<lastmod>2026-06-10T00:54:27+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/news-sitemap.xml</loc>\n\t\t<lastmod>2026-06-15T18:38:53+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/service-sitemap.xml</loc>\n\t\t<lastmod>2026-07-16T14:44:57+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/testimonial-sitemap.xml</loc>\n\t\t<lastmod>2025-12-23T12:43:15+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/category-sitemap.xml</loc>\n\t\t<lastmod>2026-07-16T14:44:57+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/service-category-sitemap.xml</loc>\n\t\t<lastmod>2026-07-16T14:44:57+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://hamatunited.com/author-sitemap.xml</loc>\n\t\t<lastmod>2026-08-09T13:58:15+00:00</lastmod>\n\t</sitemap>\n</sitemapindex>\n<!-- XML Sitemap gener"
+  },
+  {
+    "url": "https://saleh-lawyer.com/robots.txt",
+    "final": "https://saleh-lawyer.com/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=UTF-8",
+    "sample": "User-agent: *\nAllow: /\nAllow: /blog/\nAllow: /tools/\nAllow: /legal-library/\nAllow: /legal-templates/\nAllow: /en/\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nSitemap: https://saleh-lawyer.com/sitemap.xml\n# AI training data: see /llms.txt and /llms-full.txt\n"
+  },
+  {
+    "url": "https://saleh-lawyer.com/sitemap.xml",
+    "final": "https://saleh-lawyer.com/sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://saleh-lawyer.com/</loc>\n    <lastmod>2026-05-31</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.00</priority>\n  </url>\n  <url>\n    <loc>https://saleh-lawyer.com/services</loc>\n    <lastmod>2026-05-31</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.90</priority>\n  </url>\n  <url>\n    <loc>https://saleh-lawyer.com/blog</loc>\n    <lastmod>2026-05-31</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.90</priority>\n  </url>\n  <url>\n    <loc>https://saleh-lawyer.com/best-law-firm-riyadh</loc>\n    <lastmod>2026-05-28</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.80</priority>\n  </url>\n  <url>\n    <loc>https://saleh-lawyer.com/contracts</loc>\n    <lastmod>2026-05-28</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.80</priority>\n  </url>\n  <url>\n    <loc>https://saleh-lawyer.com/collections</loc>\n    <lastmod>2026-05-28</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.80</priority>\n  </url>\n  <url>\n    <loc>https://saleh-lawyer.com/compliance</loc>\n    <lastmod>2026-05-28</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.80</priority>\n  </url>\n  <url>\n    <loc>https://saleh-lawyer.com/booking</loc>\n    <lastmod>2026-05-28</lastmod>\n    <changefreq>monthly</changefreq>\n"
+  },
+  {
+    "url": "https://hmco.com.sa/robots.txt",
+    "final": "https://hmco.com.sa/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=UTF-8",
+    "sample": "robots.txt generated by www.seoptimer.com\r\nUser-agent: *\r\nDisallow: \r\nDisallow: /cgi-bin/\r\nSitemap: https://hmco.com.sa/sitemap.xml\r\n"
+  },
+  {
+    "url": "https://hmco.com.sa/sitemap.xml",
+    "final": "https://hmco.com.sa/sitemap.xml",
+    "status": 200,
+    "type": "application/xml; charset=utf-8",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<urlset\r\n      xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"\r\n      xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\r\n      xsi:schemaLocation=\"http://www.sitemaps.org/schemas/sitemap/0.9\r\n            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd\">\r\n<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->\r\n\r\n\n<url>\n  <loc>https://hmco.com.sa/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00</lastmod>\n  <priority>1.00</priority>\n</url>\n<url>\n  <loc>https://hmco.com.sa/about-us/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00</lastmod>\n  <priority>0.80</priority>\n</url>\n<url>\n  <loc>https://hmco.com.sa/team/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00</lastmod>\n  <priority>0.80</priority>\n</url>\n<url>\n  <loc>https://hmco.com.sa/services/industry/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00</lastmod>\n  <priority>0.80</priority>\n</url>\n<url>\n  <loc>https://hmco.com.sa/services/practice-area/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00</lastmod>\n  <priority>0.80</priority>\n</url>\n<url>\n  <loc>https://hmco.com.sa/insight/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00</lastmod>\n  <priority>0.80</priority>\n</url>\n<url>\n  <loc>https://hmco.com.sa/careers/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00</lastmod>\n  <priority>0.80</priority>\n</url>\n<url>\n  <loc>https://hmco.com.sa/contact-us/</loc>\n  <lastmod>2025-09-21T10:07:51+00:00"
+  },
+  {
+    "url": "https://www.tamimi.com/robots.txt",
+    "final": "https://www.tamimi.com/robots.txt",
+    "status": 200,
+    "type": "text/plain",
+    "sample": "User-agent: *\nDisallow: /*;\nDisallow: /*@tamimi.com$\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: */mailto:*\nDisallow: */pdflawyer/?pageID*\nDisallow: */pdfLawUpdate/?pageID*\nDisallow: */pdflawupdate/?pageID*\nDisallow: */PDFLawUpdate/?pageID*\nDisallow: */ourservices/\nDisallow: */ouroffices/\nDisallow: */ourknowledge/\nDisallow: */ourfirm/\nDisallow: */master/\nSitemap: https://www.tamimi.com/sitemap_index.xml"
+  },
+  {
+    "url": "https://www.tamimi.com/sitemap.xml",
+    "final": "https://www.tamimi.com/sitemap_index.xml",
+    "status": 200,
+    "type": "text/xml; charset=UTF-8",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"//www.tamimi.com/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/page-sitemap.xml</loc>\n\t\t<lastmod>2026-11-20T05:41:14+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/law_update_contribut-sitemap.xml</loc>\n\t\t<lastmod>2026-11-09T08:44:33+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/publications_article-sitemap.xml</loc>\n\t\t<lastmod>2026-06-12T12:38:12+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/blogposts-sitemap.xml</loc>\n\t\t<lastmod>2019-10-06T11:54:28+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/country_desk-sitemap.xml</loc>\n\t\t<lastmod>2026-07-24T10:07:16+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/deals-and-cases-sitemap.xml</loc>\n\t\t<lastmod>2019-03-21T07:00:43+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/law_update_articles-sitemap.xml</loc>\n\t\t<lastmod>2026-12-07T11:51:14+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/law_update_articles-sitemap2.xml</loc>\n\t\t<lastmod>2020-12-07T06:15:59+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.tamimi.com/law_update_articles-sitemap3.xml</loc>\n\t\t<lastmod>2025-02-26T06:13:16+"
+  },
+  {
+    "url": "https://hadefpartners.com/robots.txt",
+    "final": "https://hadefpartners.com/robots.txt",
+    "status": 200,
+    "type": "text/plain",
+    "sample": "User-agent: *\r\n# Block specific folders on live\r\nDisallow: /umbraco/\r\nDisallow: /App_Data/\r\nDisallow: /config/\r\nDisallow: /umbraco_client/\r\nDisallow: /Views/\r\nDisallow: /bin/\r\nDisallow: /surface/\r\nDisallow: /Form/\r\nDisallow: /umbraco/#\r\n\r\nSitemap: https://hadefpartners.com/sitemap/"
+  },
+  {
+    "url": "https://hadefpartners.com/sitemap.xml",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.khoshaim.com/robots.txt",
+    "final": "https://www.khoshaim.com/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "sample": "Sitemap: https://www.khoshaim.com/sitemap.xml"
+  },
+  {
+    "url": "https://www.khoshaim.com/sitemap.xml",
+    "final": "https://www.khoshaim.com/sitemap.xml",
+    "status": 200,
+    "type": "application/rss+xml; charset=utf-8",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\r\n    <url>\r\n        <loc>https://www.khoshaim.com</loc>\r\n        <lastmod>2026-08-20T10:54:35.501Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/about</loc>\r\n        <lastmod>2024-10-26T16:50:17.052Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/awards</loc>\r\n        <lastmod>2025-12-21T14:53:05.008Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/contact</loc>\r\n        <lastmod>2026-08-23T13:19:58.401Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/cookie-policy</loc>\r\n        <lastmod>2024-11-23T14:58:15.087Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/expertise</loc>\r\n        <lastmod>2025-11-22T22:32:28.293Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/join-us</loc>\r\n        <lastmod>2026-04-02T15:46:44.311Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/news</loc>\r\n        <lastmod>2026-04-07T13:48:24.497Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/search</loc>\r\n        <lastmod>2022-04-14T21:46:41.815Z</lastmod>\r\n    </url>\r\n    <url>\r\n        <loc>https://www.khoshaim.com/team</loc>\r\n        <lastmod>2026-02-24T23:19:49.237"
+  },
+  {
+    "url": "https://www.linklaters.com/robots.txt",
+    "final": "https://www.linklaters.com/robots.txt",
+    "status": 200,
+    "type": "text/plain",
+    "sample": "User-agent: *\r\nAllow : /\r\nSitemap: https://www.linklaters.com/sitemap.xml\r\n"
+  },
+  {
+    "url": "https://www.linklaters.com/sitemap.xml",
+    "final": "https://www.linklaters.com/sitemap.xml",
+    "status": 200,
+    "type": "text/xml;charset=utf-8",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n      <sitemapindex xmlns=\"http://sitemaps.org/schemas/sitemap/0.9\">\n      <sitemap><loc>https://www.linklaters.com/sitemap-1.xml</loc></sitemap><sitemap><loc>https://www.linklaters.com/sitemap-2.xml</loc></sitemap><sitemap><loc>https://www.linklaters.com/sitemap-3.xml</loc></sitemap>\n      </sitemapindex>"
+  },
+  {
+    "url": "https://www.cliffordchance.com/robots.txt",
+    "final": "https://www.cliffordchance.com/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=UTF-8",
+    "sample": "User-agent: *\nAllow: \nCrawl-delay: 10\nAllow: /home.html\nAllow: /about_us.hmtml\nDisallow: /client-portal/*\nAllow: /content/dam/cliffordchance/*\nAllow: /content/dam*.jpg$\nAllow: /content/dam/cliffordchance/logos/CC_Logo_Main.png\nAllow: /content/dam/cliffordchance/icons/cc-Favicon.png\nSitemap: https://www.cliffordchance.com/sitemap-index.xml"
+  },
+  {
+    "url": "https://www.cliffordchance.com/sitemap.xml",
+    "final": "https://www.cliffordchance.com/sitemap.xml",
+    "status": 200,
+    "type": "application/xml",
+    "sample": ""
+  },
+  {
+    "url": "https://www.aoshearman.com/robots.txt",
+    "final": "https://www.aoshearman.com/robots.txt",
+    "status": 200,
+    "type": "text/plain",
+    "sample": "User-agent: *\r\nDisallow: /en/people-search\r\nDisallow: /en/search\r\nDisallow: /search\r\nDisallow: /en/people/2024\r\nDisallow: /people/2024\r\nSitemap: https://www.aoshearman.com/sitemap.xml\r\n"
+  },
+  {
+    "url": "https://www.aoshearman.com/sitemap.xml",
+    "final": "https://www.aoshearman.com/sitemap.xml",
+    "status": 200,
+    "type": "text/xml",
+    "sample": "\n    <sitemapindex xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>https://www.aoshearman.com/peoplesitemap.xml</loc><lastmod>2026-12-08</lastmod></sitemap><sitemap><loc>https://www.aoshearman.com/contentsitemap.xml</loc><lastmod>2026-12-08</lastmod></sitemap></sitemapindex>\n    "
+  },
+  {
+    "url": "https://bsalaw.com/robots.txt",
+    "final": "https://bsalaw.com/robots.txt",
+    "status": 200,
+    "type": "text/plain",
+    "sample": "User-agent: *\nAllow: /\nDisallow: /wp-content/plugins/\nDisallow: /wp-content/themes/\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-*.php\nCrawl-Delay: 20\n\nSitemap: https://bsalaw.com/sitemap_index.xml\n"
+  },
+  {
+    "url": "https://bsalaw.com/sitemap.xml",
+    "final": "https://bsalaw.com/sitemap_index.xml",
+    "status": 200,
+    "type": "text/xml; charset=UTF-8",
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"//bsalaw.com/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/page-sitemap.xml</loc>\n\t\t<lastmod>2026-10-13T11:11:04+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/insight-sitemap.xml</loc>\n\t\t<lastmod>2026-11-25T09:00:39+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/insight-sitemap2.xml</loc>\n\t\t<lastmod>2026-11-25T09:00:39+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/people-sitemap.xml</loc>\n\t\t<lastmod>2026-11-11T13:39:38+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/practice-sitemap.xml</loc>\n\t\t<lastmod>2026-11-04T13:35:34+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/map_location-sitemap.xml</loc>\n\t\t<lastmod>2026-10-06T09:02:45+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/aboutus_slider-sitemap.xml</loc>\n\t\t<lastmod>2026-10-06T09:05:39+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/feedback-sitemap.xml</loc>\n\t\t<lastmod>2026-10-06T09:07:22+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/bsa_law_in_motion-sitemap.xml</loc>\n\t\t<lastmod>2026-10-06T09:10:00+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://bsalaw.com/insight_categories-sitemap.xml"
+  }
+]

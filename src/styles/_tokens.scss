@@ -1,0 +1,64 @@
+// Warm ivory, softened forest and muted brass.
+:root {
+  --color-ink: #30483d;
+  --color-ink-secondary: #405c4e;
+  --color-text: #344139;
+  --color-muted: #505e52;
+  --color-paper: #f6f4ee;
+  --color-white: #fffdf8;
+  --color-accent: #9a8050;
+  --color-divider: #dddcd2;
+  --color-on-ink: #e5e9df;
+  --color-error: #8a3024;
+  --font-arabic: 'IBM Plex Sans Arabic', sans-serif;
+  --font-latin: 'IBM Plex Sans', 'Plex Latin Fallback', sans-serif;
+  --font-numerals: var(--font-latin);
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --color-sage: #e9ede4;
+  --color-sand: #eee8dc;
+  --radius-card: 1.5rem;
+  --content-max: 76rem;
+  --page-gutter: clamp(1.25rem, 4vw, 4rem);
+  --transition-fast: 220ms cubic-bezier(.2, .65, .3, 1);
+}
+
+html[lang='ar'] { --font-numerals: var(--font-arabic); }
+
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  src: url('/fonts/ibm-plex-arabic-400.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  src: url('/fonts/ibm-plex-arabic-600.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  src: url('/fonts/ibm-plex-sans-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+// Match line metrics before swap; size adjustment keeps the English hero line breaks.
+@font-face { font-family: 'Plex Latin Fallback'; src: local('Arial'); font-weight: 100 500; size-adjust: 102.03%; ascent-override: 100.46%; descent-override: 26.95%; line-gap-override: 0%; }
+@font-face { font-family: 'Plex Latin Fallback'; src: local('Arial Bold'); font-weight: 600 700; size-adjust: 95.80%; ascent-override: 106.99%; descent-override: 28.71%; line-gap-override: 0%; }
+@font-face { font-family: 'IBM Plex Arabic UI'; src: url('/fonts/ibm-plex-arabic-ui-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'IBM Plex Arabic UI'; src: url('/fonts/ibm-plex-arabic-ui-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }

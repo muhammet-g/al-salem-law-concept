@@ -1,0 +1,8 @@
+{
+  "tamimi": {
+    "error": "HTTP Error 307: Temporary Redirect"
+  },
+  "psi-alsamiri": {
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+}

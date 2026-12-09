@@ -1,0 +1,344 @@
+{
+  "a": {
+    "name": "Contemporary Saudi Architecture",
+    "arabic": "العمارة السعودية المعاصرة",
+    "colors": [
+      [
+        "Primary",
+        "#142D27",
+        22
+      ],
+      [
+        "Secondary",
+        "#25483E",
+        6
+      ],
+      [
+        "Accent",
+        "#B49A68",
+        3
+      ],
+      [
+        "Background",
+        "#F5F2EB",
+        44
+      ],
+      [
+        "White",
+        "#FFFFFF",
+        12
+      ],
+      [
+        "Text",
+        "#1C2824",
+        6
+      ],
+      [
+        "Muted",
+        "#59665F",
+        4
+      ],
+      [
+        "Border",
+        "#D8D5CB",
+        3
+      ]
+    ],
+    "ar": "ibmplexsansarabic",
+    "en": "ibmplexsans",
+    "contrast": [
+      {
+        "foreground": "#142D27",
+        "background": "#F5F2EB",
+        "roles": "Primary/Background",
+        "ratio": 13.09,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#1C2824",
+        "background": "#F5F2EB",
+        "roles": "Text/Background",
+        "ratio": 13.63,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#59665F",
+        "background": "#F5F2EB",
+        "roles": "Muted/Background",
+        "ratio": 5.38,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#B49A68",
+        "background": "#F5F2EB",
+        "roles": "Accent/Background",
+        "ratio": 2.42,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#1C2824",
+        "background": "#142D27",
+        "roles": "Text/Primary",
+        "ratio": 1.04,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#B49A68",
+        "background": "#142D27",
+        "roles": "Accent/Primary",
+        "ratio": 5.41,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#59665F",
+        "background": "#142D27",
+        "roles": "Muted/Primary",
+        "ratio": 2.43,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#D8D5CB",
+        "background": "#142D27",
+        "roles": "Border/Primary",
+        "ratio": 9.97,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      }
+    ]
+  },
+  "b": {
+    "name": "Refined Corporate Editorial",
+    "arabic": "الأسلوب التحريري المؤسسي",
+    "colors": [
+      [
+        "Primary",
+        "#20333C",
+        15
+      ],
+      [
+        "Secondary",
+        "#52616B",
+        8
+      ],
+      [
+        "Accent",
+        "#78463E",
+        3
+      ],
+      [
+        "Background",
+        "#F7F5F0",
+        52
+      ],
+      [
+        "White",
+        "#FFFFFF",
+        10
+      ],
+      [
+        "Text",
+        "#202829",
+        6
+      ],
+      [
+        "Muted",
+        "#5D6460",
+        4
+      ],
+      [
+        "Border",
+        "#D7D9D7",
+        2
+      ]
+    ],
+    "ar": "notonaskharabic",
+    "en": "sourceserif4",
+    "contrast": [
+      {
+        "foreground": "#20333C",
+        "background": "#F7F5F0",
+        "roles": "Primary/Background",
+        "ratio": 12.04,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#202829",
+        "background": "#F7F5F0",
+        "roles": "Text/Background",
+        "ratio": 13.8,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#5D6460",
+        "background": "#F7F5F0",
+        "roles": "Muted/Background",
+        "ratio": 5.58,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#78463E",
+        "background": "#F7F5F0",
+        "roles": "Accent/Background",
+        "ratio": 7.02,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#202829",
+        "background": "#20333C",
+        "roles": "Text/Primary",
+        "ratio": 1.15,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#78463E",
+        "background": "#20333C",
+        "roles": "Accent/Primary",
+        "ratio": 1.71,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#5D6460",
+        "background": "#20333C",
+        "roles": "Muted/Primary",
+        "ratio": 2.16,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#D7D9D7",
+        "background": "#20333C",
+        "roles": "Border/Primary",
+        "ratio": 9.25,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      }
+    ]
+  },
+  "c": {
+    "name": "Modern Legal Authority",
+    "arabic": "الهيبة القانونية المعاصرة",
+    "colors": [
+      [
+        "Primary",
+        "#17232B",
+        40
+      ],
+      [
+        "Secondary",
+        "#2A3B44",
+        14
+      ],
+      [
+        "Accent",
+        "#AE9060",
+        3
+      ],
+      [
+        "Background",
+        "#F3F0E8",
+        25
+      ],
+      [
+        "Text",
+        "#F9F8F4",
+        6
+      ],
+      [
+        "Muted",
+        "#C0C9CB",
+        6
+      ],
+      [
+        "Neutral",
+        "#8A9BA3",
+        5
+      ],
+      [
+        "Border",
+        "#667A84",
+        1
+      ]
+    ],
+    "ar": "alexandria",
+    "en": "manrope",
+    "contrast": [
+      {
+        "foreground": "#17232B",
+        "background": "#F3F0E8",
+        "roles": "Primary/Background",
+        "ratio": 14.06,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#F9F8F4",
+        "background": "#F3F0E8",
+        "roles": "Text/Background",
+        "ratio": 1.07,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#C0C9CB",
+        "background": "#F3F0E8",
+        "roles": "Muted/Background",
+        "ratio": 1.48,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#AE9060",
+        "background": "#F3F0E8",
+        "roles": "Accent/Background",
+        "ratio": 2.65,
+        "AA_normal": false,
+        "AA_large_or_nontext": false
+      },
+      {
+        "foreground": "#F9F8F4",
+        "background": "#17232B",
+        "roles": "Text/Primary",
+        "ratio": 15.07,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#AE9060",
+        "background": "#17232B",
+        "roles": "Accent/Primary",
+        "ratio": 5.3,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#C0C9CB",
+        "background": "#17232B",
+        "roles": "Muted/Primary",
+        "ratio": 9.5,
+        "AA_normal": true,
+        "AA_large_or_nontext": true
+      },
+      {
+        "foreground": "#667A84",
+        "background": "#17232B",
+        "roles": "Border/Primary",
+        "ratio": 3.57,
+        "AA_normal": false,
+        "AA_large_or_nontext": true
+      }
+    ]
+  }
+}

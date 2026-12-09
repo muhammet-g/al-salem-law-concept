@@ -1,0 +1,62 @@
+[
+  {
+    "path": "assets/direction-a-photography.png",
+    "size_bytes": 2709887,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "format": "PNG",
+    "sha256": "7aafc38322db5240fd004cea5c7271fb09a454f66683e2d6f7a18fd7aa1b3507"
+  },
+  {
+    "path": "assets/direction-b-photography.png",
+    "size_bytes": 2198872,
+    "dimensions": [
+      2172,
+      724
+    ],
+    "format": "PNG",
+    "sha256": "717c6db621c8dd91494f61f984c25f136025de965c808f1df2fd45d3a01dcd41"
+  },
+  {
+    "path": "assets/direction-c-photography.png",
+    "size_bytes": 2087426,
+    "dimensions": [
+      1774,
+      887
+    ],
+    "format": "PNG",
+    "sha256": "acb2104310c338a3a9ff108ae0668e5bf30d569ad1bde888131e6e88c652b435"
+  },
+  {
+    "path": "moodboards/direction-a.png",
+    "size_bytes": 1579547,
+    "dimensions": [
+      1800,
+      1400
+    ],
+    "format": "PNG",
+    "sha256": "b87c718231ce1bf71a14ed7145df0bde31580363cb09d4b6a8785c6177957b5f"
+  },
+  {
+    "path": "moodboards/direction-b.png",
+    "size_bytes": 896763,
+    "dimensions": [
+      1800,
+      1400
+    ],
+    "format": "PNG",
+    "sha256": "bce6a39dd3bc3cfc65a070ba604c1556974a698ea3c95e1dff5a8e3290c3730a"
+  },
+  {
+    "path": "moodboards/direction-c.png",
+    "size_bytes": 1249729,
+    "dimensions": [
+      1800,
+      1400
+    ],
+    "format": "PNG",
+    "sha256": "29e7f02678db17aaa1769a14fc03aa55b6d0220c7028e18a6faf124aeb08a5ef"
+  }
+]

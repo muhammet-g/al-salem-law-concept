@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+__pycache__/
+.vercel/
+*.log
+*.pem
+*.key
+
+# Generated local review artifacts.
+docs/performance/
+docs/design/wireframes/
+docs/design/screenshots/
+docs/design/art-direction/assets/
+docs/design/art-direction/moodboards/
+docs/design/art-direction/references/
+docs/design/checks/*
+!docs/design/checks/performance-css-fix.json
+!docs/design/checks/browser-checks.json

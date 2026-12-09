@@ -1,0 +1,116 @@
+.contact { background: var(--color-paper); color: var(--color-text); }
+.contact-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 2rem; align-items: start; }
+.contact-intro .section-title { color: var(--color-paper); }
+.contact .section-kicker, .contact-intro .disclosure { color: var(--color-on-ink); }
+.contact-description { color: var(--color-on-ink); line-height: 1.9; font-size: 1.0625rem; margin: 1.5rem 0 0; }
+.office-information { margin-block: 3rem 1.5rem; padding-block-start: 1.5rem; border-block-start: 1px solid var(--color-accent); color: var(--color-on-ink); }
+.office-information h3 { margin: 1.5rem 0 .5rem; color: var(--color-paper); font-size: 1.125rem; font-weight: 600; }
+.office-information p { margin: .5rem 0; font-size: .9375rem; line-height: 1.8; }
+.office-information .office-location { color: var(--color-paper); }
+.office-information .disclosure { font-size: .8125rem; }
+.office-information .office-unavailable { margin-block-start: 1.5rem; }
+.contact-intro > .text-link { color: var(--color-paper); font-weight: 400; text-decoration: underline; }
+.contact-intro :focus-visible { outline-color: var(--color-paper); }
+.consultation-panel { color: var(--color-text); background: var(--color-paper); padding: clamp(1.5rem, 3.4vw, 3rem); min-width: 0; }
+.consultation-panel > h3 { margin: 0; color: var(--color-ink); font-size: 1.5rem; line-height: 1.7; }
+.form-intro { margin: 1rem 0; color: var(--color-muted); font-size: .9375rem; line-height: 1.85; }
+.form-sensitive { padding-inline-start: 1rem; border-inline-start: 1px solid var(--color-accent); color: var(--color-muted); font-size: .875rem; line-height: 1.85; margin: 1.25rem 0 1.5rem; }
+.required-note { color: var(--color-muted); margin: 0 0 1.5rem; font-size: .9375rem; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.consultation-panel fieldset { padding: 0; margin: 0; border: 0; min-width: 0; }
+.field { min-width: 0; }
+.field--full { grid-column: 1 / -1; }
+.field > label { display: block; color: var(--color-ink); margin-block-end: .5rem; font-size: .9375rem; font-weight: 600; line-height: 1.8; }
+.field input:not([type='checkbox']), .field select, .field textarea { display: block; width: 100%; min-height: 3.125rem; border: 1px solid var(--color-muted); border-radius: 0; padding: .75rem; color: var(--color-text); background: var(--color-white); font: inherit; font-size: 1rem; line-height: 1.5; }
+.field textarea { resize: vertical; min-height: 7rem; }
+.field input[aria-invalid='true'], .field select[aria-invalid='true'], .field textarea[aria-invalid='true'] { border: 2px solid var(--color-error); }
+.field-help { display: block; margin-block-start: .5rem; color: var(--color-muted); font-size: .875rem; line-height: 1.85; }
+.field-error { display: block; margin-block-start: .5rem; color: var(--color-error); font-size: .8125rem; line-height: 1.85; font-weight: 600; }
+.field > .checkbox-label { display: flex; align-items: flex-start; gap: .75rem; font-weight: 400; font-size: .875rem; margin: 0; cursor: pointer; }
+.checkbox-label input { flex-shrink: 0; width: 1.5rem; height: 1.5rem; margin: .25rem 0 0; accent-color: var(--color-ink); }
+.privacy-link { display: inline-flex; align-items: center; padding-block: .75rem; color: var(--color-ink); font-size: .8125rem; line-height: 1.85; }
+.form-submit { margin-block-start: 1rem; width: 100%; }
+.form-relationship { color: var(--color-muted); font-size: .75rem; line-height: 1.9; margin: 1rem 0 0; }
+.service-selection { margin: 0; color: var(--color-ink); font-size: .875rem; line-height: 1.85; }
+.service-selection:not(:empty) { padding-block: .75rem; margin-block-end: 1.5rem; border-block: 1px solid var(--color-divider); }
+.form-message { padding: 1rem 0; border-block-start: 2px solid var(--color-ink); margin-block: 1rem; font-size: .9375rem; line-height: 1.9; }
+.form-message p { margin: 0 0 1rem; }
+.form-message--error { color: var(--color-error); border-color: var(--color-error); }
+.form-message--error ul { padding-inline-start: 1.25rem; margin: 0; }
+.form-message--error a { display: inline-block; padding-block: .375rem; }
+.form-message--success h4 { color: var(--color-ink); font-size: 1.75rem; margin: .5rem 0 1rem; }
+.form-message--success .button { margin-block-start: 1rem; }
+.button:disabled { cursor: not-allowed; opacity: .65; }
+.language-dialog { width: min(35rem, calc(100% - 2.5rem)); padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--color-ink); color: var(--color-ink); background: var(--color-paper); }
+.language-dialog::backdrop { background: rgb(20 45 39 / 72%); }
+.language-dialog h2 { font-size: 1.375rem; margin: 0 0 2rem; line-height: 1.9; }
+.language-dialog form { display: flex; flex-wrap: wrap; gap: .75rem; }
+.language-dialog .button { flex: 1 1 12rem; font-size: .9375rem; }
+
+@media (max-width: 68rem) {
+  .contact-grid { grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: 2.5rem; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 48rem) {
+  .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .office-information { margin-block-start: 2rem; }
+  .consultation-panel { padding: 1.5rem; }
+  .consultation-panel > h3 { font-size: 1.375rem; }
+}
+
+.contact-intro { padding: 2rem; background: var(--color-ink); border-radius: var(--radius-card); }
+.contact-description { margin-block-start: 1rem; }
+.office-information { margin-block: 1.75rem 1rem; }
+.consultation-panel { background: var(--color-white); border: 1px solid var(--color-divider); border-radius: var(--radius-card); padding: 2rem; }
+.field input:not([type='checkbox']), .field select, .field textarea { border-radius: .85rem; border-color: #a4afa0;  }
+.field input:hover, .field select:hover, .field textarea:hover { border-color: var(--color-ink); }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline-offset: 2px; box-shadow: 0 0 0 4px #30483d0c; }
+.form-grid { gap: 1rem; }
+.form-intro { margin-block: .75rem; }
+.form-sensitive { margin-block: 1rem; }
+.language-dialog { border: 1px solid var(--color-divider); border-radius: 1.75rem; box-shadow: 0 24px 90px #30483d30; }
+@media (max-width: 48rem) { .contact-intro, .consultation-panel { padding: 1.5rem; } .contact-grid { gap: 1rem; } }
+
+// Progressive native picker styling; other browsers retain their accessible select.
+@supports (appearance: base-select) {
+  #demo-service, #demo-service::picker(select) { appearance: base-select; }
+  #demo-service { display: flex; align-items: center; justify-content: space-between; gap: .75rem; text-align: start; font: inherit; font-size: 1rem; line-height: 1.6; white-space: normal; }
+  #demo-service::picker-icon { color: var(--color-ink); transition: rotate var(--transition-fast); }
+  #demo-service:open::picker-icon { rotate: 180deg; }
+  #demo-service:open { border-color: var(--color-ink); box-shadow: 0 0 0 3px #30483d12; }
+  #demo-service::picker(select) { padding: .45rem; margin-block: .5rem; border: 1px solid #bac4b4; border-radius: 1rem; background: var(--color-white); color: var(--color-ink); box-shadow: 0 12px 35px #30483d20; max-height: min(23rem, 55dvh); overflow: auto; font-family: inherit; font-size: 1rem; }
+  #demo-service option { display: flex; align-items: center; gap: .65rem; min-height: 3rem; padding: .75rem; margin-block: .15rem; border-radius: .65rem; background: var(--color-white); color: var(--color-ink); font-family: inherit; font-size: 1rem; line-height: 1.6; white-space: normal; cursor: pointer; transition: background-color var(--transition-fast); }
+  #demo-service option:hover, #demo-service option:focus { background: var(--color-sage); outline: 2px solid transparent; }
+  #demo-service option:checked { background: var(--color-ink); color: var(--color-paper); }
+  #demo-service option::checkmark { color: currentColor; }
+}
+
+@supports (appearance: base-select) {
+  #demo-service::picker(select) { opacity: 0; transform: translateY(6px) scale(.98); transition: opacity 200ms ease, transform 220ms cubic-bezier(.2,.65,.3,1), display 220ms allow-discrete, overlay 220ms allow-discrete; }
+  #demo-service:open::picker(select) { opacity: 1; transform: translateY(0) scale(1); }
+  @starting-style { #demo-service:open::picker(select) { opacity: 0; transform: translateY(6px) scale(.98); } }
+}
+
+// Two balanced columns on wide screens; the contact card follows the form when stacked.
+.contact-grid { grid-template-areas: 'intro form' 'details form'; grid-template-rows: auto 1fr; align-items: stretch; }
+.contact-intro { grid-area: intro; }
+.consultation-panel { grid-area: form; }
+.contact-details { grid-area: details; min-width: 0; padding: 2rem; border: 1px solid #cbd3c3; border-radius: var(--radius-card); background: var(--color-sage); color: var(--color-ink); display: flex; flex-direction: column; }
+.contact-details h3 { margin: 0; font-size: 1.5rem; line-height: 1.6; font-weight: 600; }
+.contact-details-note { margin: .5rem 0 1.25rem; font-size: .875rem; line-height: 1.8; color: var(--color-muted); }
+.contact-details dl { display: flex; flex: 1; flex-direction: column; justify-content: space-around; margin: 0; }
+.contact-detail { padding-block: 1rem; border-block-start: 1px solid #cbd3c3; }
+.contact-detail dt { display: flex; align-items: center; gap: .7rem; font-size: .875rem; font-weight: 600; color: var(--color-ink); }
+.contact-detail dt svg { width: 1.2rem; height: 1.2rem; flex-shrink: 0; }
+.contact-detail dd { margin: .5rem 0 0; padding-inline-start: 1.9rem; font-size: 1.0625rem; line-height: 1.8; overflow-wrap: anywhere; }
+@media (max-width: 68rem) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'intro' 'form' 'details'; grid-template-rows: auto; }
+  .contact-details dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+  .contact-detail dd { font-size: 1rem; }
+}
+@media (max-width: 48rem) {
+  .contact-details { padding: 1.5rem; }
+  .contact-details dl { display: flex; gap: 0; }
+  .contact-details h3 { font-size: 1.375rem; }
+}

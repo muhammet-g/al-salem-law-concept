@@ -1,0 +1,28 @@
+{
+  "asset": "hero-architecture-v2",
+  "date": "2026-12-08",
+  "method": "image_gen built-in",
+  "source": "hero-architecture-v2.png",
+  "dimensions": {
+    "width": 1024,
+    "height": 1536
+  },
+  "fictional": true,
+  "caption_id": "image.architecture.caption",
+  "prompt": "Create ONE high-resolution portrait architectural editorial photograph, 2:3 portrait aspect, for a premium contemporary Saudi legal consultancy concept website. This is NOT a website mockup: NO typography, no graphic overlays, no frames, no collage, no logos, no text, no watermark. Single coherent fictional architectural scene: intimate contemporary Riyadh courtyard threshold, monumental but modest rectangular pale warm limestone doorway close to camera, a second precise recessed rectangular opening visible through it, quiet dark walnut vertical surface in a shaded recess and just a subtle slim aged-brass architectural detail. Strong confident asymmetrical architectural composition and generous calm surfaces, fine realistic stone pores and tactile natural material, restrained olive tree shadows crossing the limestone, sliver of pale blue sky. Soft but directional morning sun from upper left, clear beautiful shadow geometry, natural editorial photography, sophisticated warmth without orange color cast. Eye-level architectural tilt-shift photography, meticulously straight verticals, excellent optical clarity and authentic subtle surface imperfections. Frame the doorway so its opening and deep shadow are around the central 60 percent of image, permitting both a portrait desktop crop and square-ish mobile crop without losing the focal threshold. No people, no desks, no courtroom, no legal icons, no palace, no hotel grandeur, no identifiable real landmark. Image must feel like a quiet architectural threshold and protection, rather than a real-estate development advertisement. Ultra-detailed clean high-resolution photography, full-bleed image, portrait orientation.",
+  "web_derivatives": [
+    {
+      "path": "../../../public/images/hero-architecture-v2-480.webp",
+      "width": 480
+    },
+    {
+      "path": "../../../public/images/hero-architecture-v2-800.webp",
+      "width": 800
+    },
+    {
+      "path": "../../../public/images/hero-architecture-v2-1024.webp",
+      "width": 1024
+    }
+  ],
+  "notes": "Created for this concept project. Fictional architecture, not an actual office or identifiable real location. Web derivatives preserve source proportions and are never upscaled."
+}
