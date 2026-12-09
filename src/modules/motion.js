@@ -1,9 +1,16 @@
-// حركة دخول وعدادات؛ تتوقف عند تقليل الحركة أو مغادرة الصفحة.
-// Entrance animations and counters; stop when reduced motion is requested or the page is left.
+// تستورد main هذه الوحدة عند السماح بالحركة فقط؛ HTML يحمل المحتوى والأرقام النهائية.
+// مراقب الظهور يبدأ العمل مرة واحدة، وstop ينظفه عند المغادرة أو تقليل الحركة.
+const COUNTER_DURATION = 1100;
+const CARD_DURATION = 650;
+const HEADING_DURATION = 700;
+const STAGGER_DELAY = 90;
+
 export function initMotion() {
   const media = window.matchMedia('(prefers-reduced-motion: no-preference)');
   const counters = [...document.querySelectorAll('[data-count]')];
-  const formatter = new Intl.NumberFormat(document.documentElement.lang === 'ar' ? 'ar-SA' : 'en');
+  const formatter = new Intl.NumberFormat(
+    document.documentElement.lang === 'ar' ? 'ar-SA' : 'en',
+  );
   const animations = new Set();
   const activeCounters = new Map();
   let counterObserver;
@@ -19,12 +26,15 @@ export function initMotion() {
       { duration, delay, easing: ease, fill: 'backwards' },
     );
     animations.add(animation);
-    animation.finished.then(() => animations.delete(animation), () => animations.delete(animation));
+    animation.finished.then(
+      () => animations.delete(animation),
+      () => animations.delete(animation),
+    );
   };
   // إطار واحد يحدّث العدادات النشطة فقط. | A single frame loop updates only active counters.
   const tick = (now) => {
     for (const [element, state] of activeCounters) {
-      const progress = Math.min(1, (now - state.start) / 1100);
+      const progress = Math.min(1, (now - state.start) / COUNTER_DURATION);
       const value = Math.round(state.target * (1 - (1 - progress) ** 3));
       if (value !== state.value) {
         state.output.textContent = state.labels[value];
@@ -47,47 +57,82 @@ export function initMotion() {
     animations.forEach((animation) => animation.cancel());
     animations.clear();
     counters.forEach((element) => {
-      element.querySelector('[data-count-value]').textContent = formatter.format(Number(element.dataset.count));
+      element.querySelector('[data-count-value]').textContent =
+        formatter.format(Number(element.dataset.count));
       if (element.dataset.counted) element.dataset.countComplete = 'true';
     });
   };
-  // شغّل الحركة المسموحة فقط، مع عدم إعادة العناصر التي ظهرت. | Start only permitted motion without replaying revealed elements.
+  const startCounter = (element) => {
+    if (element.dataset.counted) return;
+    element.dataset.counted = 'true';
+    const target = Number(element.dataset.count);
+    activeCounters.set(element, {
+      target,
+      start: performance.now(),
+      value: -1,
+      output: element.querySelector('[data-count-value]'),
+      labels: Array.from({ length: target + 1 }, (_, value) =>
+        formatter.format(value),
+      ),
+    });
+  };
+
+  const reveal = (element) => {
+    if (element.dataset.revealed) return;
+    element.dataset.revealed = 'true';
+    if (element.dataset.reveal === 'cards') {
+      [...element.children].forEach((card, index) => {
+        animate(card, 18, CARD_DURATION, index * STAGGER_DELAY);
+      });
+      return;
+    }
+    if (element.dataset.reveal === 'steps') {
+      element.querySelectorAll('.process-number').forEach((number, index) => {
+        animate(number, 12, CARD_DURATION, index * STAGGER_DELAY);
+      });
+      return;
+    }
+    animate(element, 8, HEADING_DURATION);
+    element.classList.add('is-revealed');
+  };
+
+  // المراقبان يحددان متى يبدأ العمل؛ دالتا البدء تحددان ما الذي يتغير.
   const start = () => {
     if (!media.matches) return;
-    counterObserver = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        counterObserver.unobserve(entry.target);
-        const element = entry.target;
-        if (element.dataset.counted) continue;
-        element.dataset.counted = 'true';
-        const target = Number(element.dataset.count);
-        activeCounters.set(element, { target, start: performance.now(), value: -1, output: element.querySelector('[data-count-value]'), labels: Array.from({ length: target + 1 }, (_, i) => formatter.format(i)) });
-      }
-      if (activeCounters.size && frame === undefined) frame = requestAnimationFrame(tick);
-    }, { threshold: .5 });
-    counters.forEach((element) => counterObserver.observe(element));
-    revealObserver = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const target = entry.target;
-        revealObserver.unobserve(target);
-        if (target.dataset.revealed) continue;
-        target.dataset.revealed = 'true';
-        if (target.dataset.reveal === 'cards') {
-          [...target.children].forEach((child, index) => animate(child, 18, 650, index * 90));
-        } else if (target.dataset.reveal === 'steps') {
-          target.querySelectorAll('.process-number').forEach((child, index) => animate(child, 12, 650, index * 90));
-        } else {
-          animate(target, 8, 700);
-          target.classList.add('is-revealed');
+    counterObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          counterObserver.unobserve(entry.target);
+          startCounter(entry.target);
         }
-      }
-    }, { threshold: .15 });
-    document.querySelectorAll('[data-reveal]').forEach((element) => revealObserver.observe(element));
+        if (activeCounters.size && frame === undefined)
+          frame = requestAnimationFrame(tick);
+      },
+      { threshold: 0.5 },
+    );
+    counters.forEach((element) => counterObserver.observe(element));
+    revealObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          revealObserver.unobserve(entry.target);
+          reveal(entry.target);
+        }
+      },
+      { threshold: 0.15 },
+    );
+    document
+      .querySelectorAll('[data-reveal]')
+      .forEach((element) => revealObserver.observe(element));
   };
-  media.addEventListener('change', () => { stop(); start(); });
+  media.addEventListener('change', () => {
+    stop();
+    start();
+  });
   window.addEventListener('pagehide', stop);
-  window.addEventListener('pageshow', (event) => { if (event.persisted) start(); });
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) start();
+  });
   start();
 }
