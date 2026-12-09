@@ -1,0 +1,818 @@
+[
+  {
+    "page": "ar-home",
+    "device": "mobile",
+    "before": {
+      "fcp": {
+        "median": 1020.3261,
+        "min": 761.8879999999999,
+        "max": 1029.7597
+      },
+      "lcp": {
+        "median": 1811.888,
+        "min": 1810.3260999999998,
+        "max": 1815.7597
+      },
+      "tbt": {
+        "median": 138,
+        "min": 86,
+        "max": 249
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 1203.8400157043993,
+        "min": 1171.3837556688295,
+        "max": 1359.0813812747144
+      },
+      "scores": {
+        "performance": {
+          "median": 98,
+          "min": 95,
+          "max": 99
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 763.5211999999999,
+        "min": 756.9177,
+        "max": 957.7348
+      },
+      "lcp": {
+        "median": 1812.7348000000002,
+        "min": 1806.9177,
+        "max": 1813.5212000000001
+      },
+      "tbt": {
+        "median": 101.54115000000002,
+        "min": 79,
+        "max": 102
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 1059.218559519299,
+        "min": 986.3297366207496,
+        "max": 1108.832630102464
+      },
+      "scores": {
+        "performance": {
+          "median": 99,
+          "min": 99,
+          "max": 99
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    }
+  },
+  {
+    "page": "ar-home",
+    "device": "desktop",
+    "before": {
+      "fcp": {
+        "median": 316.3563,
+        "min": 270.783,
+        "max": 325.9298
+      },
+      "lcp": {
+        "median": 413.783,
+        "min": 413.3563,
+        "max": 416.9298
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 484.7075125949818,
+        "min": 474.19234882292574,
+        "max": 492.014474581277
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 311.3434,
+        "min": 294.6975,
+        "max": 331.3289
+      },
+      "lcp": {
+        "median": 410.8289,
+        "min": 408.6975,
+        "max": 411.3434
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 430.87688144151844,
+        "min": 421.26310420111673,
+        "max": 439.14256795163965
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    }
+  },
+  {
+    "page": "en-home",
+    "device": "mobile",
+    "before": {
+      "fcp": {
+        "median": 1084.2363,
+        "min": 999.8829000000001,
+        "max": 1094.0527
+      },
+      "lcp": {
+        "median": 1658.0526999999997,
+        "min": 1656.8829,
+        "max": 1658.2363
+      },
+      "tbt": {
+        "median": 87.99999999999977,
+        "min": 83,
+        "max": 143
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 1391.0704876528935,
+        "min": 1390.1175554365343,
+        "max": 1463.6039184361016
+      },
+      "scores": {
+        "performance": {
+          "median": 99,
+          "min": 98,
+          "max": 99
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 757.0228999999999,
+        "min": 755.6225999999999,
+        "max": 994.5926999999999
+      },
+      "lcp": {
+        "median": 1657.0229,
+        "min": 1655.6226,
+        "max": 1657.5927
+      },
+      "tbt": {
+        "median": 100,
+        "min": 37,
+        "max": 101
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 1140.6311536244443,
+        "min": 1020.7364407607444,
+        "max": 1204.069726932404
+      },
+      "scores": {
+        "performance": {
+          "median": 99,
+          "min": 99,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    }
+  },
+  {
+    "page": "en-home",
+    "device": "desktop",
+    "before": {
+      "fcp": {
+        "median": 336.4887,
+        "min": 325.2131,
+        "max": 360.2214
+      },
+      "lcp": {
+        "median": 392.4887,
+        "min": 390.21310000000005,
+        "max": 407.7214
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0.0002307284937427307
+      },
+      "speedIndex": {
+        "median": 564.9177660082089,
+        "min": 501.89644423542836,
+        "max": 583.3640465637
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 306.0414,
+        "min": 298.286,
+        "max": 309.8987
+      },
+      "lcp": {
+        "median": 387.8987,
+        "min": 384.28599999999994,
+        "max": 388.04139999999995
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 444.897725574927,
+        "min": 434.6882383184453,
+        "max": 485.84859244913946
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 66,
+          "min": 66,
+          "max": 66
+        }
+      }
+    }
+  },
+  {
+    "page": "ar-privacy",
+    "device": "mobile",
+    "before": {
+      "fcp": {
+        "median": 760.1378,
+        "min": 757.2318,
+        "max": 762.1533
+      },
+      "lcp": {
+        "median": 760.1378,
+        "min": 757.2318,
+        "max": 762.1533
+      },
+      "tbt": {
+        "median": 4,
+        "min": 0,
+        "max": 87.38409999999999
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 1092.3698699694583,
+        "min": 935.9528799952936,
+        "max": 1176.8850860342932
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 758.7181,
+        "min": 757.3597,
+        "max": 758.8797999999999
+      },
+      "lcp": {
+        "median": 758.7181,
+        "min": 757.3597,
+        "max": 758.8797999999999
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 9
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 981.6751360402016,
+        "min": 943.0656139539909,
+        "max": 985.183010097866
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    }
+  },
+  {
+    "page": "ar-privacy",
+    "device": "desktop",
+    "before": {
+      "fcp": {
+        "median": 267.7548,
+        "min": 265.6838,
+        "max": 271.9545
+      },
+      "lcp": {
+        "median": 267.7548,
+        "min": 265.6838,
+        "max": 271.9545
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 317.7074850219345,
+        "min": 313.22716833936533,
+        "max": 323.01073750438684
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 274.4599,
+        "min": 267.1476,
+        "max": 281.2455
+      },
+      "lcp": {
+        "median": 274.4599,
+        "min": 267.1476,
+        "max": 281.2455
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 353.56985914144195,
+        "min": 315.70464496106626,
+        "max": 365.2069458629449
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    }
+  },
+  {
+    "page": "en-privacy",
+    "device": "mobile",
+    "before": {
+      "fcp": {
+        "median": 756.2046,
+        "min": 755.7840000000001,
+        "max": 756.6929
+      },
+      "lcp": {
+        "median": 756.2046,
+        "min": 755.7840000000001,
+        "max": 756.6929
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 920.7192139574622,
+        "min": 912.3875480301142,
+        "max": 924.54961597785
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 756.6808000000001,
+        "min": 755.6507999999999,
+        "max": 992.4436000000001
+      },
+      "lcp": {
+        "median": 756.6808000000001,
+        "min": 755.6507999999999,
+        "max": 992.4436000000001
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 916.9388360157681,
+        "min": 915.3838399792385,
+        "max": 1064.2373760854625
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    }
+  },
+  {
+    "page": "en-privacy",
+    "device": "desktop",
+    "before": {
+      "fcp": {
+        "median": 268.2579,
+        "min": 265.5778,
+        "max": 268.6382
+      },
+      "lcp": {
+        "median": 268.2579,
+        "min": 265.5778,
+        "max": 268.6382
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 328.79829835088094,
+        "min": 321.5591266556994,
+        "max": 332.244167493968
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    },
+    "after": {
+      "fcp": {
+        "median": 264.6651,
+        "min": 263.3241,
+        "max": 265.4574
+      },
+      "lcp": {
+        "median": 264.6651,
+        "min": 263.3241,
+        "max": 265.4574
+      },
+      "tbt": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "speedIndex": {
+        "median": 326.04580749999997,
+        "min": 321.3682549363899,
+        "max": 330.1614575213862
+      },
+      "scores": {
+        "performance": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "accessibility": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "median": 63,
+          "min": 63,
+          "max": 63
+        }
+      }
+    }
+  }
+]

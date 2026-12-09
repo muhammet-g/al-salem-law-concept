@@ -1,0 +1,47 @@
+[
+  {
+    "test": "browser-checks.py",
+    "status": "passed",
+    "seconds": 11.17
+  },
+  {
+    "test": "design-interactions.py",
+    "status": "passed",
+    "seconds": 8.52
+  },
+  {
+    "test": "picker-checks.py",
+    "status": "passed",
+    "seconds": 5.26
+  },
+  {
+    "test": "disclosure-navigation.py",
+    "status": "passed",
+    "seconds": 35.68
+  },
+  {
+    "test": "reveal-motion.py",
+    "status": "passed",
+    "seconds": 12.75
+  },
+  {
+    "test": "critical-css.py",
+    "status": "passed",
+    "seconds": 19.33
+  },
+  {
+    "test": "refactoring-checks.py",
+    "status": "passed",
+    "seconds": 27.46
+  },
+  {
+    "test": "refactoring-dom.py",
+    "status": "passed",
+    "seconds": 26.85
+  },
+  {
+    "test": "maintenance-checks.py",
+    "status": "passed",
+    "seconds": 9.14
+  }
+]

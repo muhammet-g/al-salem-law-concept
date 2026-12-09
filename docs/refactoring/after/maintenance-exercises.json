@@ -1,0 +1,100 @@
+[
+  {
+    "task": "hero-title",
+    "files": [
+      "src/content/ar.json",
+      "src/content/en.json"
+    ],
+    "fileCount": 2,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "brand-color",
+    "files": [
+      "src/styles/_tokens.scss"
+    ],
+    "fileCount": 1,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "add-faq",
+    "files": [
+      "src/content/ar.json",
+      "src/content/en.json",
+      "build/home.js"
+    ],
+    "fileCount": 3,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "edit-service",
+    "files": [
+      "src/content/ar.json",
+      "src/content/en.json"
+    ],
+    "fileCount": 2,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "edit-field",
+    "files": [
+      "build/consultation.js"
+    ],
+    "fileCount": 1,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "motion-duration",
+    "files": [
+      "src/modules/motion.js"
+    ],
+    "fileCount": 1,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "add-section",
+    "files": [
+      "src/content/ar.json",
+      "src/content/en.json",
+      "build/home.js",
+      "src/modules/sections.js",
+      "src/modules/language.js"
+    ],
+    "fileCount": 5,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "mobile-service-card",
+    "files": [
+      "src/styles/_sections.scss"
+    ],
+    "fileCount": 1,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "disable-one-reveal",
+    "files": [
+      "build/home.js"
+    ],
+    "fileCount": 1,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  },
+  {
+    "task": "phone-validation",
+    "files": [
+      "src/lib/validation.js"
+    ],
+    "fileCount": 1,
+    "fourPageBuild": "passed",
+    "outputAssertion": "passed"
+  }
+]

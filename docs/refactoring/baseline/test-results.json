@@ -1,0 +1,50 @@
+[
+  {
+    "test": "browser-checks.py",
+    "source_unchanged": true,
+    "artifact_paths_redirected_in_memory": true,
+    "status": "passed",
+    "seconds": 18.78,
+    "log": "logs/browser-checks.py.txt"
+  },
+  {
+    "test": "design-interactions.py",
+    "source_unchanged": true,
+    "artifact_paths_redirected_in_memory": true,
+    "status": "passed",
+    "seconds": 11.14,
+    "log": "logs/design-interactions.py.txt"
+  },
+  {
+    "test": "picker-checks.py",
+    "source_unchanged": true,
+    "artifact_paths_redirected_in_memory": true,
+    "status": "passed",
+    "seconds": 7.0,
+    "log": "logs/picker-checks.py.txt"
+  },
+  {
+    "test": "disclosure-navigation.py",
+    "source_unchanged": true,
+    "artifact_paths_redirected_in_memory": true,
+    "status": "passed",
+    "seconds": 38.61,
+    "log": "logs/disclosure-navigation.py.txt"
+  },
+  {
+    "test": "reveal-motion.py",
+    "source_unchanged": true,
+    "artifact_paths_redirected_in_memory": true,
+    "status": "passed",
+    "seconds": 11.9,
+    "log": "logs/reveal-motion.py.txt"
+  },
+  {
+    "test": "critical-css.py",
+    "source_unchanged": true,
+    "artifact_paths_redirected_in_memory": true,
+    "status": "passed",
+    "seconds": 17.12,
+    "log": "logs/critical-css.py.txt"
+  }
+]

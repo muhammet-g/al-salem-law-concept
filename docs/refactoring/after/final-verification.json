@@ -1,0 +1,27 @@
+{
+  "runtime_unchanged_since_tests_and_measurement": true,
+  "protected_docs_unchanged": 76,
+  "unmodified_source_files": [
+    "src/content/ar.json",
+    "src/content/en.json",
+    "package.json",
+    "package-lock.json",
+    "vite.config.js",
+    "index.html",
+    "en/index.html",
+    "privacy.html",
+    "en/privacy.html",
+    "tests/validation.test.js"
+  ],
+  "public_assets_unchanged": true,
+  "lighthouse_runs": 24,
+  "performance_range": [
+    99,
+    100
+  ],
+  "accessibility": 100,
+  "bestPractices": 100,
+  "maxLighthouseCLS": 0,
+  "format_checks": "Prettier and Black passed",
+  "branch": "refactor/readability-maintainability"
+}

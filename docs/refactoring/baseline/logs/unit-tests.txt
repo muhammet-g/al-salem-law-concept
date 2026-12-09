@@ -1,0 +1,18 @@
+
+> al-salem-law-concept@0.1.0 test
+> node --test
+
+✔ names support Unicode and enforce trimmed length (2.7396ms)
+✔ phone normalization accepts Arabic and Persian numerals without asserting identity (1.2444ms)
+✔ email is optional and format validation never verifies ownership (1.1278ms)
+✔ service is restricted to the six approved values (2.3077ms)
+✔ summary is optional and limited to 600 Unicode code points (0.872ms)
+✔ privacy consent always requires an explicit checked state (0.3222ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 388.8213

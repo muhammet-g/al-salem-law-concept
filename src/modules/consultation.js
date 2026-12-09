@@ -1,18 +1,23 @@
 import { validateField } from '../lib/validation.js';
 
+// تستدعيه main بعد وجود HTML؛ يتعامل مع القالب في build/consultation والتحقق النقي في lib.
+// الحالة محلية: حقول لُمست ومحاولة إكمال؛ اللغة لا تحتاج إلا الدالة isDirty.
 // تحقق محلي وإدارة حالات النموذج؛ لا توجد عملية إرسال شبكي.
-// Local validation and form state management; no network submission occurs.
 export function initConsultation() {
   const form = document.querySelector('#consultation-form');
   if (!form) return { isDirty: () => false };
-  const copy = JSON.parse(document.querySelector('#consultation-copy').textContent);
+  const copy = JSON.parse(
+    document.querySelector('#consultation-copy').textContent,
+  );
   const keys = ['name', 'phone', 'email', 'service', 'summary', 'consent'];
-  const fields = Object.fromEntries(keys.map((key) => [key, form.querySelector(`#demo-${key}`)]));
+  const fields = Object.fromEntries(
+    keys.map((key) => [key, form.querySelector(`#demo-${key}`)]),
+  );
   const serviceKeys = new Set(Object.keys(copy.services));
   const fieldset = form.querySelector('[data-form-fields]');
   const actions = form.querySelector('[data-form-actions]');
   const button = form.querySelector('[data-complete]');
-  const summary = form.querySelector('#form-errors');
+  const errorSummary = form.querySelector('#form-errors');
   const errorList = form.querySelector('[data-error-list]');
   const success = form.querySelector('[data-form-success]');
   const failure = form.querySelector('[data-form-failure]');
@@ -28,7 +33,12 @@ export function initConsultation() {
     error.textContent = messageKey ? copy.errors[messageKey] : '';
     error.hidden = !messageKey;
     control.setAttribute('aria-invalid', String(Boolean(messageKey)));
-    control.setAttribute('aria-describedby', [key !== 'consent' ? `${key}-help` : '', messageKey ? `${key}-error` : ''].filter(Boolean).join(' '));
+    control.setAttribute(
+      'aria-describedby',
+      [key !== 'consent' ? `${key}-help` : '', messageKey ? `${key}-error` : '']
+        .filter(Boolean)
+        .join(' '),
+    );
     return messageKey;
   };
 
@@ -46,8 +56,8 @@ export function initConsultation() {
       li.append(link);
       errorList.append(li);
     }
-    summary.hidden = !errorList.children.length;
-    return !summary.hidden;
+    errorSummary.hidden = !errorList.children.length;
+    return !errorSummary.hidden;
   };
 
   // مسح القيم وحالات التحقق معًا، دون تخزين مدخلات. | Clear values and validation state together without storing entries.
@@ -55,17 +65,28 @@ export function initConsultation() {
     form.reset();
     touched.clear();
     attempted = false;
-    summary.hidden = true;
+    errorSummary.hidden = true;
     selection.textContent = '';
     failure.hidden = true;
     errorList.replaceChildren();
     for (const key of keys) {
       fields[key].removeAttribute('aria-invalid');
-      fields[key].setAttribute('aria-describedby', key === 'consent' ? '' : `${key}-help`);
+      fields[key].setAttribute(
+        'aria-describedby',
+        key === 'consent' ? '' : `${key}-help`,
+      );
       const error = form.querySelector(`#${key}-error`);
       error.hidden = true;
       error.textContent = '';
     }
+  };
+
+  // العودة للتحرير تمسح التجربة السابقة؛ التركيز واختيار الخدمة مسؤولية المستدعي.
+  const restartForm = () => {
+    reset();
+    success.hidden = true;
+    fieldset.hidden = false;
+    actions.hidden = false;
   };
 
   // الإكمال يراجع المدخلات ثم يمسحها ويعرض نتيجة تجريبية فقط. | Completion validates, clears entries and shows a demo result only.
@@ -73,7 +94,10 @@ export function initConsultation() {
     if (button.disabled) return;
     attempted = true;
     failure.hidden = true;
-    if (updateSummary()) { summary.focus(); return; }
+    if (updateSummary()) {
+      errorSummary.focus();
+      return;
+    }
     button.disabled = true;
     try {
       reset();
@@ -89,9 +113,15 @@ export function initConsultation() {
     }
   };
 
-  form.addEventListener('submit', (event) => { event.preventDefault(); complete(); });
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    complete();
+  });
   form.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' && event.target.matches('input:not([type="checkbox"])')) {
+    if (
+      event.key === 'Enter' &&
+      event.target.matches('input:not([type="checkbox"])')
+    ) {
       event.preventDefault();
       complete();
     }
@@ -99,10 +129,14 @@ export function initConsultation() {
   button.addEventListener('click', complete);
   form.querySelector('[data-retry]').addEventListener('click', complete);
   form.querySelector('[data-restart]').addEventListener('click', () => {
-    reset(); success.hidden = true; fieldset.hidden = false; actions.hidden = false; fields.name.focus();
+    restartForm();
+    fields.name.focus();
   });
   for (const key of keys) {
-    fields[key].addEventListener('blur', () => { touched.add(key); showFieldError(key); });
+    fields[key].addEventListener('blur', () => {
+      touched.add(key);
+      showFieldError(key);
+    });
     fields[key].addEventListener('input', () => {
       if (attempted) updateSummary();
       else if (touched.has(key)) showFieldError(key);
@@ -112,7 +146,9 @@ export function initConsultation() {
   // أعلن الخدمة المختارة دون تغيير بقية مدخلات المستخدم. | Announce the selected service without replacing other entries.
   const announceService = () => {
     const title = copy.services[fields.service.value];
-    selection.textContent = title ? copy.selected.replace('{service}', title) : '';
+    selection.textContent = title
+      ? copy.selected.replace('{service}', title)
+      : '';
   };
   fields.service.addEventListener('change', announceService);
   document.addEventListener('click', (event) => {
@@ -120,22 +156,31 @@ export function initConsultation() {
     if (!link || !link.getAttribute('href')?.endsWith('#contact')) return;
     if (link.dataset.service && serviceKeys.has(link.dataset.service)) {
       if (!success.hidden) {
-        reset(); success.hidden = true; fieldset.hidden = false; actions.hidden = false;
+        restartForm();
       }
       fields.service.value = link.dataset.service;
       showFieldError('service');
       announceService();
       if (attempted) updateSummary();
     }
-    requestAnimationFrame(() => document.querySelector('#consultation-form-title').focus({ preventScroll: true }));
+    requestAnimationFrame(() =>
+      document
+        .querySelector('#consultation-form-title')
+        .focus({ preventScroll: true }),
+    );
   });
 
   // لا تستعد المدخلات الشخصية عند الرجوع من ذاكرة التنقل. | Do not restore personal entries from the navigation cache.
-  window.addEventListener('pagehide', () => {
-    reset(); success.hidden = true; fieldset.hidden = false; actions.hidden = false;
-  });
+  window.addEventListener('pagehide', restartForm);
   // تفعيل الحقول بعد ربط المعالجات فقط؛ تبقى معطلة دون JavaScript. | Enable fields only after handlers are attached; they stay disabled without JavaScript.
   fieldset.disabled = false;
   button.disabled = false;
-  return { isDirty: () => keys.some((key) => key === 'consent' ? fields[key].checked : fields[key].value.trim() !== '') };
+  return {
+    isDirty: () =>
+      keys.some((key) =>
+        key === 'consent'
+          ? fields[key].checked
+          : fields[key].value.trim() !== '',
+      ),
+  };
 }

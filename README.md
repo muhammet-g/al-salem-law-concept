@@ -114,8 +114,20 @@ python tests/design-interactions.py
 python tests/disclosure-navigation.py
 ```
 
-تغطي اللغتين وأحجام الشاشة والتنقل والنموذج والعمل دون JavaScript. تستخدم حاليًا مسار Edge على Windows؛ عدّله في الاختبارات لبيئة أخرى. لا يلزم Python لبناء الموقع أو نشره.
+تغطي اللغتين وأحجام الشاشة والتنقل والنموذج والعمل دون JavaScript. إعداد المتصفح مشترك في `tests/browser_support.py`؛ استخدم متغير `EDGE_PATH` لتغيير مساره دون تعديل الاختبارات. لا يلزم Python لبناء الموقع أو نشره.
 
 يفحص `tests/critical-css.py` أول عرض مع تأخير JavaScript، ويتطلب خادمي 5173 و4173. إعادة توليد الأصول عبر `build/optimize-assets.py` اختيارية وتتطلب Pillow وfontTools.
 
 آخر قياس محلي موثق لسطح المكتب بعد إصلاح تحميل CSS: **Performance 100، Accessibility 100، Best Practices 100، CLS 0**، وSEO **66** مع `noindex`. هذه نتائج مخبرية لنسخة محددة؛ ليست ضمانًا لنتائج الاستضافة أو بديلًا لتدقيق وصول شامل وقياسات مستخدمين حقيقية. [سجل المعالجة](docs/design/checks/performance-css-fix.json).
+
+## فهم المشروع وصيانته
+
+ابدأ بـ[خريطة البنية والملفات](docs/refactoring/architecture-guide.md). يوثق [تقرير إعادة الهيكلة](docs/refactoring/refactoring-report.md) القرارات وأمثلة قبل/بعد ونتائج التحقق، ويشرح [دليل أدلة الاختبار](docs/refactoring/README.md) الملفات المرجعية والمخرجات المحلية.
+
+لتشغيل جميع اختبارات المتصفح والمقارنة المرئية وتمارين الصيانة، شغّل التطوير على5173 ومعاينة بناء حديث على4173، ثم:
+
+```bash
+python tests/run-browser-checks.py
+```
+
+تحتاج المقارنة المرئية Pillow إضافة إلى Playwright. تذهب المخرجات الجديدة افتراضيًا إلى `docs/refactoring/after/`، ويمكن تغيير وجهتها عبر `BROWSER_ARTIFACT_DIR`. تمارين الصيانة العشرة تعمل داخل نسخ مؤقتة وتترك الموقع الفعلي كما هو. راجع دليل البنية لأوامر قياس الأداء، ولا تشغل Lighthouse بالتوازي مع اختبارات المتصفح.

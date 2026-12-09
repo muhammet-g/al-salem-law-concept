@@ -1,0 +1,16 @@
+{"id": "ar-home-mobile-normal", "loadShiftSum": 0.0006703636422431243, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.629}
+{"id": "ar-home-mobile-delayed", "loadShiftSum": 0.0006703636422431243, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.787}
+{"id": "ar-home-desktop-normal", "loadShiftSum": 0.001572463937045793, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.191}
+{"id": "ar-home-desktop-delayed", "loadShiftSum": 0.0015239144448822343, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.159}
+{"id": "en-home-mobile-normal", "loadShiftSum": 0, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.638}
+{"id": "en-home-mobile-delayed", "loadShiftSum": 4.2172450591083165e-05, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.816}
+{"id": "en-home-desktop-normal", "loadShiftSum": 0.00013546984903540263, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.19}
+{"id": "en-home-desktop-delayed", "loadShiftSum": 0.00017684155466538248, "postLoadShiftSum": 0, "forcedLayoutCount": 1, "forcedLayoutMs": 0.15}
+{"id": "ar-privacy-mobile-normal", "loadShiftSum": 0.000140983798196362, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}
+{"id": "ar-privacy-mobile-delayed", "loadShiftSum": 0.000140983798196362, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}
+{"id": "ar-privacy-desktop-normal", "loadShiftSum": 0.012599632402299856, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}
+{"id": "ar-privacy-desktop-delayed", "loadShiftSum": 0.011631374076992673, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}
+{"id": "en-privacy-mobile-normal", "loadShiftSum": 4.2172450591083165e-05, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}
+{"id": "en-privacy-mobile-delayed", "loadShiftSum": 4.2172450591083165e-05, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}
+{"id": "en-privacy-desktop-normal", "loadShiftSum": 4.137170562997986e-05, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}
+{"id": "en-privacy-desktop-delayed", "loadShiftSum": 0.00011165750955841579, "postLoadShiftSum": 0, "forcedLayoutCount": 0, "forcedLayoutMs": 0.0}

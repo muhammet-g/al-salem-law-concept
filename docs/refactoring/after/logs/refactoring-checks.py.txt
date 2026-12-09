@@ -1,0 +1,1 @@
+PASS: 32 DOM/text/computed-style/geometry cases; all available baseline screenshots pixel-identical.

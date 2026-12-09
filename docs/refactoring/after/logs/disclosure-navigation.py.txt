@@ -1,0 +1,1 @@
+PASS: gradual FAQ open/close, rapid toggles, picker entry/exit, four-icon bottom nav, footer clearance and reduced motion in both languages.

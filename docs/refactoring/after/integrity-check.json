@@ -1,0 +1,38 @@
+{
+  "protected_docs_unchanged": 76,
+  "content_and_metadata_unchanged": true,
+  "dependencies_unchanged": true,
+  "public_assets_unchanged": true,
+  "assertion_counts": [
+    {
+      "file": "browser-checks.py",
+      "assertions_before": 68,
+      "assertions_after": 68
+    },
+    {
+      "file": "design-interactions.py",
+      "assertions_before": 17,
+      "assertions_after": 17
+    },
+    {
+      "file": "picker-checks.py",
+      "assertions_before": 9,
+      "assertions_after": 9
+    },
+    {
+      "file": "disclosure-navigation.py",
+      "assertions_before": 18,
+      "assertions_after": 18
+    },
+    {
+      "file": "reveal-motion.py",
+      "assertions_before": 4,
+      "assertions_after": 4
+    },
+    {
+      "file": "critical-css.py",
+      "assertions_before": 3,
+      "assertions_after": 3
+    }
+  ]
+}

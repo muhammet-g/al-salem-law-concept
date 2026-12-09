@@ -1,0 +1,141 @@
+{
+  "layouts": [
+    {
+      "route": "/",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 1920,
+      "passed": true
+    },
+    {
+      "route": "/privacy.html",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "route": "/privacy.html",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/privacy.html",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "route": "/privacy.html",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "route": "/privacy.html",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/privacy.html",
+      "width": 1920,
+      "passed": true
+    },
+    {
+      "route": "/en/privacy.html",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "route": "/en/privacy.html",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/privacy.html",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "route": "/en/privacy.html",
+      "width": 1024,
+      "passed": true
+    },
+    {
+      "route": "/en/privacy.html",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/privacy.html",
+      "width": 1920,
+      "passed": true
+    }
+  ],
+  "interactions": [
+    {
+      "language": "ar",
+      "menu_faq_services_form_errors_success_failure_retry_privacy_language": "passed",
+      "network_contains_no_form_entries": true
+    },
+    {
+      "language": "en",
+      "menu_faq_services_form_errors_success_failure_retry_privacy_language": "passed",
+      "network_contains_no_form_entries": true
+    }
+  ],
+  "console_errors": [],
+  "failed_requests": [],
+  "local_links_valid": true,
+  "no_js_content_and_form_safety": "passed",
+  "scope": "Development checks; not a full WCAG, screen-reader, cross-browser or field performance audit."
+}
